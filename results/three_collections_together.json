@@ -1,0 +1,141 @@
+{
+ "metrics": [
+  "MASE",
+  "CRPS"
+ ],
+ "comparisons": {
+  "refined / history_only vs chronos_2 / history_only": {
+   "sources": 64,
+   "mean_percent": [
+    -1.70259626513789,
+    -2.045782643953864
+   ],
+   "interval_95_low": [
+    -3.405718212087616,
+    -3.948894299209793
+   ],
+   "interval_95_high": [
+    0.03055462671928133,
+    -0.10496362504035517
+   ],
+   "sources_with_lower_error": [
+    41,
+    33
+   ]
+  },
+  "combined / history_only vs chronos_2 / history_only": {
+   "sources": 64,
+   "mean_percent": [
+    -0.5256934148699544,
+    -0.5917439623577048
+   ],
+   "interval_95_low": [
+    -2.5857939687951803,
+    -2.9496480809572345
+   ],
+   "interval_95_high": [
+    1.577973826761192,
+    1.8234470359137944
+   ],
+   "sources_with_lower_error": [
+    35,
+    32
+   ]
+  },
+  "refined / almanac vs chronos_2 / history_only": {
+   "sources": 64,
+   "mean_percent": [
+    -8.339043725797001,
+    -10.455823315622947
+   ],
+   "interval_95_low": [
+    -10.952575413624965,
+    -13.616663615255698
+   ],
+   "interval_95_high": [
+    -5.648805182998117,
+    -7.179325160923289
+   ],
+   "sources_with_lower_error": [
+    54,
+    53
+   ]
+  },
+  "combined / almanac vs chronos_2 / history_only": {
+   "sources": 64,
+   "mean_percent": [
+    -8.65509725796053,
+    -10.776818099038532
+   ],
+   "interval_95_low": [
+    -11.31560074000818,
+    -13.949495327936233
+   ],
+   "interval_95_high": [
+    -5.914779526314851,
+    -7.487164440576278
+   ],
+   "sources_with_lower_error": [
+    55,
+    57
+   ]
+  },
+  "refined / almanac vs chronos_2 / almanac": {
+   "sources": 64,
+   "mean_percent": [
+    -2.0963467342328124,
+    -2.6745829325451442
+   ],
+   "interval_95_low": [
+    -3.7639123826025633,
+    -4.384093927965493
+   ],
+   "interval_95_high": [
+    -0.39988573838511954,
+    -0.934507693543174
+   ],
+   "sources_with_lower_error": [
+    40,
+    35
+   ]
+  },
+  "chronos_2 / almanac vs chronos_2 / history_only": {
+   "sources": 64,
+   "mean_percent": [
+    -6.376367769053415,
+    -7.9950753025643255
+   ],
+   "interval_95_low": [
+    -8.851054411666336,
+    -11.073709465560121
+   ],
+   "interval_95_high": [
+    -3.8344935803904745,
+    -4.809858617655127
+   ],
+   "sources_with_lower_error": [
+    49,
+    51
+   ]
+  },
+  "refined / almanac vs refined / history_only": {
+   "sources": 64,
+   "mean_percent": [
+    -6.75139648505837,
+    -8.585685127879783
+   ],
+   "interval_95_low": [
+    -9.129645337795523,
+    -11.814169400447183
+   ],
+   "interval_95_high": [
+    -4.310904366884738,
+    -5.239006008959501
+   ],
+   "sources_with_lower_error": [
+    51,
+    49
+   ]
+  }
+ }
+}

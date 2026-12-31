@@ -1,0 +1,7 @@
+# ndbc
+
+Significant wave height in metres at NDBC moored buoys in the Atlantic and Pacific basins, averaged within each UTC hour. Unit: m. One value is an hour. Time stamps are in universal time, local time zone America/Los_Angeles.
+
+Series: `41004` (EDISTO - 41 NM Southeast of Charleston, SC), `41010` (CANAVERAL EAST - 120NM East of Cape Canaveral), `41041` (NORTH EQUATORIAL TWO - 890 NM East of Martinique), `41047` (NE BAHAMAS - 350 NM ENE of Nassau, Bahamas), `42001` (MID GULF - 180 nm South of Southwest Pass, LA), `42035` (GALVESTON,TX -  22 NM East of Galveston, TX), `42056` (Yucatan Basin - 120 NM ESE of Cozumel, MX), `44007` (PORTLAND - 12 NM Southeast of Portland,ME), `44011` (GEORGES BANK 170 NM East of Hyannis, MA), `44020` (NANTUCKET SOUND), `46005` (WEST WASHINGTON - 300NM West of Aberdeen, WA), `46014` (PT ARENA - 19NM North of Point Arena, CA), `46025` (Santa Monica Basin - 33NM WSW of Santa Monica, CA), `46028` (CAPE SAN MARTIN - 55NM West NW of Morro Bay, CA), `46042` (MONTEREY - 27NM WNW of Monterey, CA), `46060` (WEST ORCA BAY - 8NM NW of Hinchinbrook Is., AK), `46069` (SOUTH SANTA ROSA - 14 NM SW of Santa Rosa Island, CA), `46073` (SOUTHEAST BERING SEA - 205 NM WNW of Dutch Harbor, AK), `46077` (SHELIKOF STRAIT, AK), `46083` (FAIRWEATHER GROUND - 105 NM West  of Juneau, AK), `46088` (NEW DUNGENESS - 17 NM NE of Port Angeles, WA), `51002` (SOUTHWEST HAWAII - 215NM SSW of Hilo, HI), `51101` (NORTHWESTERN HAWAII TWO - 186 NM NW of Kauai Is., HI)
+
+频率 H，一天 24 个点，时间索引的时区 UTC。

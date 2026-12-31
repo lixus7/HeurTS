@@ -1,0 +1,2094 @@
+{
+ "note": "Differences are in percent, and negative values mean that the tailored programs are more accurate. Intervals are 95 percent, from a t distribution over the sources. The programs were written with the past of each dataset at hand. The grid load of Spain is left out because day and month are exchanged in a part of the public data.",
+ "long_horizon": {
+  "E_bdg-2_bear": {
+   "mse": {
+    "chronos_2": 0.3067,
+    "refined": 0.3184697785377244,
+    "tailored": 0.24663223206064294,
+    "tailored_claude_opus_5_6": 0.2565385580550591,
+    "tailored_gpt_6_3_astra": 0.24783673337676182
+   },
+   "mae": {
+    "tailored": 0.30470283192953657
+   }
+  },
+  "E_hog": {
+   "mse": {
+    "chronos_2": 0.3988,
+    "refined": 0.4090017859065246,
+    "tailored": 0.3792792719755786,
+    "tailored_claude_opus_5_6": 0.3667198124759738,
+    "tailored_gpt_6_3_astra": 0.41218787262801415
+   },
+   "mae": {
+    "tailored": 0.4136906259595816
+   }
+  },
+  "E_lcl": {
+   "mse": {
+    "chronos_2": 0.6219,
+    "refined": 0.6264158249000973,
+    "tailored": 0.6087939148704095,
+    "tailored_claude_opus_5_6": 0.6142745392129263,
+    "tailored_gpt_6_3_astra": 0.6081169332877716
+   },
+   "mae": {
+    "tailored": 0.42792113046809777
+   }
+  },
+  "E_borealis": {
+   "mse": {
+    "chronos_2": 1.0927,
+    "refined": 1.014729125636826,
+    "tailored": 1.0000679657042935,
+    "tailored_claude_opus_5_6": 1.0040464635711004,
+    "tailored_gpt_6_3_astra": 1.0139318485057527
+   },
+   "mae": {
+    "tailored": 0.5932529760429124
+   }
+  },
+  "E_gfc17_load": {
+   "mse": {
+    "chronos_2": 0.2641,
+    "refined": 0.27882629531762515,
+    "tailored": 0.20510420390644712,
+    "tailored_claude_opus_5_6": 0.2062766486763124,
+    "tailored_gpt_6_3_astra": 0.21328778724191436
+   },
+   "mae": {
+    "tailored": 0.3213982653634352
+   }
+  },
+  "E_sceaux": {
+   "mse": {
+    "chronos_2": 0.6071,
+    "refined": 0.6064205807058366,
+    "tailored": 0.54105495888172,
+    "tailored_claude_opus_5_6": 0.5603010424598073,
+    "tailored_gpt_6_3_astra": 0.5485423199064674
+   },
+   "mae": {
+    "tailored": 0.5308177431489394
+   }
+  },
+  "E_azure_vm_traces_2017": {
+   "mse": {
+    "chronos_2": 2.2411,
+    "refined": 2.346074815230608,
+    "tailored": 2.2463170176027227,
+    "tailored_claude_opus_5_6": 2.260983792450648,
+    "tailored_gpt_6_3_astra": 2.2595516740474113
+   },
+   "mae": {
+    "tailored": 0.3137495186057765
+   }
+  },
+  "ETTh1": {
+   "mse": {
+    "chronos_2": 0.4074,
+    "refined": 0.38755545308665895,
+    "tailored": 0.36638859521190303,
+    "tailored_claude_opus_5_6": 0.3959159782087417,
+    "tailored_gpt_6_3_astra": 0.3582412602060409,
+    "linear_model": 0.41752885674734114
+   },
+   "mae": {
+    "tailored": 0.3910735432352069
+   }
+  },
+  "ETTh2": {
+   "mse": {
+    "chronos_2": 0.3645,
+    "refined": 0.3396951575777638,
+    "tailored": 0.3225155228282646,
+    "tailored_claude_opus_5_6": 0.3252711730327565,
+    "tailored_gpt_6_3_astra": 0.3283503639467399,
+    "linear_model": 0.3339891808450917
+   },
+   "mae": {
+    "tailored": 0.35756437994867984
+   }
+  },
+  "ETTm1": {
+   "mse": {
+    "chronos_2": 0.4014,
+    "refined": 0.3635742885754731,
+    "tailored": 0.32267944029440443,
+    "tailored_claude_opus_5_6": 0.33870679496730766,
+    "tailored_gpt_6_3_astra": 0.31293238660149636,
+    "linear_model": 0.35963160015521006
+   },
+   "mae": {
+    "tailored": 0.3533992617077313
+   }
+  },
+  "ETTm2": {
+   "mse": {
+    "chronos_2": 0.2721,
+    "refined": 0.2622412719394391,
+    "tailored": 0.2490773245710895,
+    "tailored_claude_opus_5_6": 0.2519616885940471,
+    "tailored_gpt_6_3_astra": 0.2521079045781088,
+    "linear_model": 0.24864810466569115
+   },
+   "mae": {
+    "tailored": 0.2998876239731719
+   }
+  },
+  "Weather": {
+   "mse": {
+    "chronos_2": 0.2549,
+    "refined": 0.23418215327910546,
+    "tailored": 0.19850778533534785,
+    "tailored_claude_opus_5_6": 0.2083829340401194,
+    "tailored_gpt_6_3_astra": 0.19414155945075326,
+    "linear_model": 0.23954202952284578
+   },
+   "mae": {
+    "tailored": 0.23264864110496575
+   }
+  },
+  "ECL": {
+   "mse": {
+    "chronos_2": 0.1557,
+    "refined": 0.1581835650184839,
+    "tailored": 0.14190779640286497,
+    "tailored_claude_opus_5_6": 0.14523182189588357,
+    "tailored_gpt_6_3_astra": 0.14386571101400283,
+    "linear_model": 0.1571515085255463
+   },
+   "mae": {
+    "tailored": 0.2366506588988928
+   }
+  },
+  "Traffic": {
+   "mse": {
+    "chronos_2": 0.3832,
+    "refined": 0.4042097912455574,
+    "tailored": 0.322283002554829,
+    "tailored_claude_opus_5_6": 0.3371866511939689,
+    "tailored_gpt_6_3_astra": 0.3196487448790343,
+    "linear_model": 0.4095558295207463
+   },
+   "mae": {
+    "tailored": 0.21374139953482307
+   }
+  },
+  "PEMS03": {
+   "mse": {
+    "chronos_2": 0.32,
+    "refined": 0.25574442320175766,
+    "tailored": 0.13095130666849988,
+    "tailored_claude_opus_5_6": 0.1352998793457014,
+    "tailored_gpt_6_3_astra": 0.1458561214281062,
+    "linear_model": 0.1580619347893574
+   },
+   "mae": {
+    "tailored": 0.22822329903532435
+   }
+  },
+  "PEMS04": {
+   "mse": {
+    "chronos_2": 0.3371,
+    "refined": 0.2981772816377204,
+    "tailored": 0.13688461854609035,
+    "tailored_claude_opus_5_6": 0.15265081764969077,
+    "tailored_gpt_6_3_astra": 0.13320058252856237,
+    "linear_model": 0.11187133286365808
+   },
+   "mae": {
+    "tailored": 0.23822509246318901
+   }
+  },
+  "PEMS07": {
+   "mse": {
+    "chronos_2": 0.2791,
+    "refined": 0.25324214589339533,
+    "tailored": 0.11351967524929553,
+    "tailored_claude_opus_5_6": 0.1284863581465761,
+    "tailored_gpt_6_3_astra": 0.11370855384170186,
+    "linear_model": 0.0921367435649507
+   },
+   "mae": {
+    "tailored": 0.2112448675582694
+   }
+  },
+  "PEMS08": {
+   "mse": {
+    "chronos_2": 0.4722,
+    "refined": 0.46481272128235795,
+    "tailored": 0.23391210075745683,
+    "tailored_claude_opus_5_6": 0.26165576362225124,
+    "tailored_gpt_6_3_astra": 0.23805943861236972,
+    "linear_model": 0.2285558488829737
+   },
+   "mae": {
+    "tailored": 0.24165442452286062
+   }
+  }
+ },
+ "gift_eval": {
+  "metrics": [
+   "MASE",
+   "CRPS"
+  ],
+  "relative_to_seasonal_naive": {
+   "tailored": [
+    0.6567659141830862,
+    0.44859585895231785
+   ],
+   "chronos_2": [
+    0.6977934020150602,
+    0.48541592743764506
+   ],
+   "chronos_2, one series at a time": [
+    0.703643848589651,
+    0.49113059106400975
+   ],
+   "refined": [
+    0.7136124718307231,
+    0.4987862747777168
+   ]
+  },
+  "difference_percent": {
+   "chronos_2": [
+    -5.879603864624771,
+    -7.585261711474633
+   ],
+   "chronos_2, one series at a time": [
+    -6.662167870937075,
+    -8.660574781046016
+   ],
+   "refined": [
+    -7.966026364673972,
+    -10.062509408015718
+   ]
+  },
+  "tailored_by_configuration": {
+   "m4_yearly/A/short": [
+    3.0438996382792154,
+    0.10572215016348371
+   ],
+   "m4_quarterly/Q/short": [
+    1.1278169361632886,
+    0.07376359583147625
+   ],
+   "m4_monthly/M/short": [
+    0.901670487963962,
+    0.09020635882806398
+   ],
+   "m4_weekly/W/short": [
+    1.8547323895485088,
+    0.034955390740069
+   ],
+   "m4_daily/D/short": [
+    3.2437857828545837,
+    0.02168640460487764
+   ],
+   "m4_hourly/H/short": [
+    0.6757236982739007,
+    0.026788108098301552
+   ],
+   "electricity/15T/short": [
+    0.9181664916193596,
+    0.07954320380444133
+   ],
+   "electricity/15T/medium": [
+    0.79042526970791,
+    0.06948726323326322
+   ],
+   "electricity/15T/long": [
+    0.8390364231607933,
+    0.0707722719163312
+   ],
+   "electricity/H/short": [
+    0.8554021162431501,
+    0.057882387117154356
+   ],
+   "electricity/H/medium": [
+    1.0403942946446707,
+    0.07181860347721522
+   ],
+   "electricity/H/long": [
+    1.1242369174450058,
+    0.08001204798028366
+   ],
+   "electricity/D/short": [
+    1.359795358136145,
+    0.05325929230559991
+   ],
+   "electricity/W/short": [
+    1.3302419773893555,
+    0.04470935419956878
+   ],
+   "solar/10T/short": [
+    0.7627990693625879,
+    0.38724785564178704
+   ],
+   "solar/10T/medium": [
+    0.7938819931635077,
+    0.2969872840014702
+   ],
+   "solar/10T/long": [
+    0.813884571596663,
+    0.29888838249621563
+   ],
+   "solar/H/short": [
+    0.8373887000301452,
+    0.2958828009988905
+   ],
+   "hospital/M/short": [
+    0.7260383640571074,
+    0.045696354679142515
+   ],
+   "covid_deaths/D/short": [
+    26.008220278110652,
+    0.022680135877777785
+   ],
+   "us_births/D/short": [
+    0.21979667766760297,
+    0.010847662693166405
+   ],
+   "solar/H/long": [
+    0.8788833166379342,
+    0.2928563035125694
+   ],
+   "solar/D/short": [
+    1.0022216118079603,
+    0.2705076864683351
+   ],
+   "solar/W/short": [
+    0.7519733770917798,
+    0.11095880216028171
+   ],
+   "us_births/M/short": [
+    0.43364933070749756,
+    0.009066160059401727
+   ],
+   "us_births/W/short": [
+    0.7749512350333339,
+    0.009340277442214173
+   ],
+   "saugeen/D/short": [
+    2.7952493350212864,
+    0.3373374053074797
+   ],
+   "saugeen/M/short": [
+    0.7489791060820439,
+    0.2930627278022753
+   ],
+   "solar/H/medium": [
+    0.8508029980215118,
+    0.29463004524981007
+   ],
+   "temperature_rain/D/short": [
+    1.3240185591891744,
+    0.5416626754314349
+   ],
+   "saugeen/W/short": [
+    1.167927812518933,
+    0.3477400303862694
+   ],
+   "kdd_cup_2018/H/short": [
+    0.9381474927051289,
+    0.37753884086067596
+   ],
+   "kdd_cup_2018/D/short": [
+    1.2129191058423303,
+    0.38378268529000387
+   ],
+   "car_parts/M/short": [
+    0.7976268791644565,
+    0.8640065838377402
+   ],
+   "kdd_cup_2018/H/long": [
+    1.022613542225027,
+    0.45076860499446486
+   ],
+   "restaurant/D/short": [
+    0.6673550965314258,
+    0.250220787959985
+   ],
+   "kdd_cup_2018/H/medium": [
+    1.0534914538251339,
+    0.4316808099120115
+   ],
+   "hierarchical_sales/D/short": [
+    0.7339954461688959,
+    0.5666538432813213
+   ],
+   "hierarchical_sales/W/short": [
+    0.703314412824113,
+    0.3329289647039783
+   ],
+   "loop_seattle/5T/short": [
+    0.6225535304822393,
+    0.054775834017373966
+   ],
+   "loop_seattle/5T/medium": [
+    0.6803912224398974,
+    0.05995922471883127
+   ],
+   "loop_seattle/5T/long": [
+    0.6862581786780534,
+    0.060042898551518925
+   ],
+   "loop_seattle/H/short": [
+    0.699500806096732,
+    0.04831895206440423
+   ],
+   "loop_seattle/H/medium": [
+    0.722260258135759,
+    0.0493041648915116
+   ],
+   "loop_seattle/H/long": [
+    0.7491414064017755,
+    0.05092577632571283
+   ],
+   "loop_seattle/D/short": [
+    0.6706652901447374,
+    0.03081128016397472
+   ],
+   "sz_taxi/15T/short": [
+    0.5431399875415284,
+    0.20014459551703073
+   ],
+   "sz_taxi/15T/medium": [
+    0.5303290570455524,
+    0.1990497964842519
+   ],
+   "sz_taxi/15T/long": [
+    0.4971542040703589,
+    0.1916307959545941
+   ],
+   "sz_taxi/H/short": [
+    0.5537204139854766,
+    0.13379528187549194
+   ],
+   "m_dense/H/short": [
+    0.5967558518519824,
+    0.09109371340518138
+   ],
+   "ett1/D/short": [
+    1.732591565885044,
+    0.2791743285139969
+   ],
+   "ett1/W/short": [
+    1.558926406534929,
+    0.2659673690902997
+   ],
+   "ett2/15T/short": [
+    0.725025643798889,
+    0.06267364216033872
+   ],
+   "ett2/15T/medium": [
+    0.8450805870018823,
+    0.08548971699278465
+   ],
+   "m_dense/H/long": [
+    0.5688320585539881,
+    0.08852921203234798
+   ],
+   "m_dense/D/short": [
+    0.4792060338597719,
+    0.04134864138436967
+   ],
+   "ett1/15T/short": [
+    0.6548836089989842,
+    0.14939021827941348
+   ],
+   "ett1/15T/medium": [
+    0.9564173187625425,
+    0.21901391495394973
+   ],
+   "m_dense/H/medium": [
+    0.5577100679092404,
+    0.08691238620318503
+   ],
+   "ett2/D/short": [
+    1.2164423645131188,
+    0.08874568125244818
+   ],
+   "ett2/W/short": [
+    0.7512188380307594,
+    0.07682234121969034
+   ],
+   "jena_weather/10T/short": [
+    0.26558171464509994,
+    0.02553419343660416
+   ],
+   "ett1/15T/long": [
+    0.9814800062410587,
+    0.22019823498178948
+   ],
+   "ett1/H/short": [
+    0.7964680360358662,
+    0.1702153745563446
+   ],
+   "ett1/H/medium": [
+    1.2649475759074518,
+    0.2525146658930164
+   ],
+   "ett1/H/long": [
+    1.3655626153387843,
+    0.26280055474976693
+   ],
+   "ett2/15T/long": [
+    0.8552892920732228,
+    0.08750729475965728
+   ],
+   "ett2/H/short": [
+    0.7343150722148237,
+    0.06379856667772894
+   ],
+   "ett2/H/medium": [
+    0.9974106797073093,
+    0.09851348911236552
+   ],
+   "ett2/H/long": [
+    0.9849911365633315,
+    0.09831525186485256
+   ],
+   "jena_weather/10T/medium": [
+    0.5654662813660883,
+    0.043585740447731655
+   ],
+   "jena_weather/10T/long": [
+    0.6078293762116461,
+    0.04515115294451419
+   ],
+   "bitbrains_fast_storage/5T/short": [
+    0.738880833218894,
+    0.3951227974293987
+   ],
+   "jena_weather/H/short": [
+    0.5122811569960122,
+    0.040062009913701804
+   ],
+   "jena_weather/H/medium": [
+    0.7303236805503619,
+    0.046323197163027435
+   ],
+   "jena_weather/H/long": [
+    0.8337802914277098,
+    0.05195338598983272
+   ],
+   "jena_weather/D/short": [
+    0.9480486988750791,
+    0.0407676090741986
+   ],
+   "bitbrains_fast_storage/5T/medium": [
+    1.0055527343370716,
+    0.6562342455175876
+   ],
+   "bitbrains_fast_storage/5T/long": [
+    0.9057530094679976,
+    0.756914336051716
+   ],
+   "bitbrains_fast_storage/H/short": [
+    1.1330012270179977,
+    0.6676871403922071
+   ],
+   "bitbrains_rnd/5T/short": [
+    1.6720073175530894,
+    0.4039982579376174
+   ],
+   "bitbrains_rnd/5T/medium": [
+    4.413186405829498,
+    0.6940890323995563
+   ],
+   "bitbrains_rnd/5T/long": [
+    3.313153460460081,
+    0.6507072158740024
+   ],
+   "bitbrains_rnd/H/short": [
+    5.602400090237351,
+    0.6038989182503767
+   ],
+   "bizitobs_application/10S/short": [
+    1.2052636169650512,
+    0.009917306920217412
+   ],
+   "bizitobs_application/10S/medium": [
+    2.392341781677251,
+    0.034871976444689964
+   ],
+   "bizitobs_application/10S/long": [
+    3.4208162444640964,
+    0.05753256498258076
+   ],
+   "bizitobs_service/10S/medium": [
+    1.0476795954808835,
+    0.028492311712303438
+   ],
+   "bizitobs_service/10S/long": [
+    1.3130224460806914,
+    0.05027860487851615
+   ],
+   "bizitobs_l2c/5T/short": [
+    0.20027528880747617,
+    0.05352765055235078
+   ],
+   "bizitobs_l2c/5T/medium": [
+    0.43990027993921277,
+    0.18852691495647167
+   ],
+   "bizitobs_service/10S/short": [
+    0.7466689094046021,
+    0.014933827599356714
+   ],
+   "bizitobs_l2c/5T/long": [
+    0.4332254230431234,
+    0.1958116137062823
+   ],
+   "bizitobs_l2c/H/short": [
+    0.4535674332859936,
+    0.19225936284979936
+   ],
+   "bizitobs_l2c/H/medium": [
+    0.465842769816239,
+    0.2204078818215448
+   ],
+   "bizitobs_l2c/H/long": [
+    0.5297477294201828,
+    0.24306989160270812
+   ]
+  },
+  "programs_of_claude_opus_5_6_around_chronos_2": {
+   "relative_to_seasonal_naive": [
+    0.6650199584689667,
+    0.4686681654641515
+   ],
+   "difference_percent": {
+    "chronos_2, one series at a time": [
+     -5.489124959750602,
+     -4.573615655093787
+    ],
+    "chronos_2": [
+     -4.696725915070521,
+     -3.4501879783590095
+    ]
+   }
+  },
+  "programs_around_chronos_3_large": {
+   "relative_to_seasonal_naive": {
+    "chronos_3_large, one series at a time": [
+     0.6803781213092427,
+     0.453731527421579
+    ],
+    "the same with almanac": [
+     0.6742964622422413,
+     0.45020010751983475
+    ],
+    "tailored around it": [
+     0.6566630012039327,
+     0.44037648664033996
+    ],
+    "tailored around it, claude_opus_5_6": [
+     0.6661008506341503,
+     0.45438714649558587
+    ],
+    "tailored around it, gpt_6_3_astra": [
+     0.6576721810996171,
+     0.433441902624156
+    ]
+   },
+   "difference_percent": {
+    "chronos_3_large, one series at a time": {
+     "mean_percent": [
+      -3.5,
+      -2.9
+     ],
+     "interval_95_low": [
+      -6.2,
+      -6.3
+     ],
+     "interval_95_high": [
+      -0.7,
+      0.6
+     ]
+    },
+    "the same with almanac": {
+     "mean_percent": [
+      -2.6,
+      -2.2
+     ],
+     "interval_95_low": [
+      -5.0,
+      -5.3
+     ],
+     "interval_95_high": [
+      -0.2,
+      1.1
+     ]
+    },
+    "official entry of chronos_3_large": {
+     "mean_percent": [
+      3.1,
+      2.4
+     ],
+     "interval_95_low": [
+      -0.4,
+      -1.4
+     ],
+     "interval_95_high": [
+      6.6,
+      6.4
+     ]
+    }
+   }
+  }
+ },
+ "recent_sources": {
+  "metrics": [
+   "MASE",
+   "CRPS"
+  ],
+  "sources": 54,
+  "comparisons": {
+   "average vs refined": {
+    "mean_percent": [
+     -11.116,
+     -13.498
+    ],
+    "interval_95_low": [
+     -14.283,
+     -17.709
+    ],
+    "interval_95_high": [
+     -7.831,
+     -9.072
+    ]
+   },
+   "average vs refined with almanac": {
+    "mean_percent": [
+     -3.765,
+     -4.324
+    ],
+    "interval_95_low": [
+     -5.053,
+     -5.775
+    ],
+    "interval_95_high": [
+     -2.46,
+     -2.85
+    ]
+   },
+   "average vs combined with almanac": {
+    "mean_percent": [
+     -3.484,
+     -3.798
+    ],
+    "interval_95_low": [
+     -4.939,
+     -5.331
+    ],
+    "interval_95_high": [
+     -2.007,
+     -2.241
+    ]
+   },
+   "average vs chronos_2": {
+    "mean_percent": [
+     -12.822,
+     -15.155
+    ],
+    "interval_95_low": [
+     -16.11,
+     -19.187
+    ],
+    "interval_95_high": [
+     -9.405,
+     -10.923
+    ]
+   },
+   "average vs chronos_2 with almanac": {
+    "mean_percent": [
+     -6.041,
+     -6.723
+    ],
+    "interval_95_low": [
+     -8.098,
+     -8.994
+    ],
+    "interval_95_high": [
+     -3.937,
+     -4.395
+    ]
+   },
+   "average vs chronos_3_large": {
+    "mean_percent": [
+     -7.678,
+     -9.579
+    ],
+    "interval_95_low": [
+     -10.75,
+     -13.352
+    ],
+    "interval_95_high": [
+     -4.501,
+     -5.641
+    ]
+   },
+   "average vs chronos_3_large with almanac": {
+    "mean_percent": [
+     -1.647,
+     -2.1
+    ],
+    "interval_95_low": [
+     -3.047,
+     -3.657
+    ],
+    "interval_95_high": [
+     -0.227,
+     -0.517
+    ]
+   },
+   "average vs chronos_3_tiny": {
+    "mean_percent": [
+     -10.144,
+     -12.762
+    ],
+    "interval_95_low": [
+     -13.564,
+     -16.982
+    ],
+    "interval_95_high": [
+     -6.588,
+     -8.327
+    ]
+   },
+   "average vs chronos_3_tiny with almanac": {
+    "mean_percent": [
+     -3.032,
+     -3.749
+    ],
+    "interval_95_low": [
+     -4.67,
+     -5.42
+    ],
+    "interval_95_high": [
+     -1.366,
+     -2.049
+    ]
+   },
+   "average vs toto_2": {
+    "mean_percent": [
+     -11.391,
+     -13.953
+    ],
+    "interval_95_low": [
+     -15.211,
+     -18.402
+    ],
+    "interval_95_high": [
+     -7.398,
+     -9.263
+    ]
+   },
+   "average vs toto_2 with almanac": {
+    "mean_percent": [
+     -4.083,
+     -5.183
+    ],
+    "interval_95_low": [
+     -5.956,
+     -7.297
+    ],
+    "interval_95_high": [
+     -2.172,
+     -3.022
+    ]
+   },
+   "average vs tirex_2": {
+    "mean_percent": [
+     -12.004,
+     -14.627
+    ],
+    "interval_95_low": [
+     -15.702,
+     -18.913
+    ],
+    "interval_95_high": [
+     -8.144,
+     -10.115
+    ]
+   },
+   "average vs tirex_2 with almanac": {
+    "mean_percent": [
+     -4.083,
+     -5.031
+    ],
+    "interval_95_low": [
+     -5.944,
+     -7.04
+    ],
+    "interval_95_high": [
+     -2.185,
+     -2.979
+    ]
+   },
+   "average vs chronos_bolt_base": {
+    "mean_percent": [
+     -15.346,
+     -20.312
+    ],
+    "interval_95_low": [
+     -18.813,
+     -24.605
+    ],
+    "interval_95_high": [
+     -11.731,
+     -15.774
+    ]
+   },
+   "average vs chronos_bolt_base with almanac": {
+    "mean_percent": [
+     -8.507,
+     -12.04
+    ],
+    "interval_95_low": [
+     -10.478,
+     -14.8
+    ],
+    "interval_95_high": [
+     -6.494,
+     -9.192
+    ]
+   },
+   "average vs seasonal naive": {
+    "mean_percent": [
+     -33.356,
+     -48.873
+    ],
+    "interval_95_low": [
+     -37.571,
+     -52.555
+    ],
+    "interval_95_high": [
+     -28.858,
+     -44.905
+    ]
+   },
+   "average vs chronos_2 fine-tuned": {
+    "mean_percent": [
+     -14.6,
+     -17.878
+    ],
+    "interval_95_low": [
+     -18.248,
+     -22.385
+    ],
+    "interval_95_high": [
+     -10.79,
+     -13.11
+    ]
+   },
+   "average vs chronos_2 fine-tuned, with almanac": {
+    "mean_percent": [
+     -7.471,
+     -8.916
+    ],
+    "interval_95_low": [
+     -9.948,
+     -11.994
+    ],
+    "interval_95_high": [
+     -4.926,
+     -5.73
+    ]
+   },
+   "claude_opus_5_6 vs refined": {
+    "mean_percent": [
+     -10.672,
+     -13.092
+    ],
+    "interval_95_low": [
+     -13.93,
+     -17.371
+    ],
+    "interval_95_high": [
+     -7.292,
+     -8.591
+    ]
+   },
+   "claude_opus_5_6 vs refined with almanac": {
+    "mean_percent": [
+     -3.285,
+     -3.874
+    ],
+    "interval_95_low": [
+     -4.607,
+     -5.37
+    ],
+    "interval_95_high": [
+     -1.944,
+     -2.354
+    ]
+   },
+   "claude_opus_5_6 vs combined with almanac": {
+    "mean_percent": [
+     -3.002,
+     -3.346
+    ],
+    "interval_95_low": [
+     -4.419,
+     -4.874
+    ],
+    "interval_95_high": [
+     -1.565,
+     -1.793
+    ]
+   },
+   "claude_opus_5_6 vs chronos_2": {
+    "mean_percent": [
+     -12.387,
+     -14.757
+    ],
+    "interval_95_low": [
+     -15.742,
+     -18.874
+    ],
+    "interval_95_high": [
+     -8.898,
+     -10.431
+    ]
+   },
+   "claude_opus_5_6 vs chronos_2 with almanac": {
+    "mean_percent": [
+     -5.572,
+     -6.285
+    ],
+    "interval_95_low": [
+     -7.656,
+     -8.66
+    ],
+    "interval_95_high": [
+     -3.44,
+     -3.848
+    ]
+   },
+   "claude_opus_5_6 vs chronos_3_large": {
+    "mean_percent": [
+     -7.218,
+     -9.154
+    ],
+    "interval_95_low": [
+     -10.377,
+     -12.988
+    ],
+    "interval_95_high": [
+     -3.946,
+     -5.151
+    ]
+   },
+   "claude_opus_5_6 vs chronos_3_large with almanac": {
+    "mean_percent": [
+     -1.156,
+     -1.64
+    ],
+    "interval_95_low": [
+     -2.661,
+     -3.275
+    ],
+    "interval_95_high": [
+     0.372,
+     0.024
+    ]
+   },
+   "claude_opus_5_6 vs chronos_3_tiny": {
+    "mean_percent": [
+     -9.695,
+     -12.352
+    ],
+    "interval_95_low": [
+     -13.186,
+     -16.612
+    ],
+    "interval_95_high": [
+     -6.064,
+     -7.874
+    ]
+   },
+   "claude_opus_5_6 vs chronos_3_tiny with almanac": {
+    "mean_percent": [
+     -2.548,
+     -3.297
+    ],
+    "interval_95_low": [
+     -4.251,
+     -4.989
+    ],
+    "interval_95_high": [
+     -0.814,
+     -1.574
+    ]
+   },
+   "claude_opus_5_6 vs toto_2": {
+    "mean_percent": [
+     -10.948,
+     -13.549
+    ],
+    "interval_95_low": [
+     -14.86,
+     -18.099
+    ],
+    "interval_95_high": [
+     -6.857,
+     -8.746
+    ]
+   },
+   "claude_opus_5_6 vs toto_2 with almanac": {
+    "mean_percent": [
+     -3.604,
+     -4.738
+    ],
+    "interval_95_low": [
+     -5.543,
+     -7.007
+    ],
+    "interval_95_high": [
+     -1.625,
+     -2.413
+    ]
+   },
+   "claude_opus_5_6 vs tirex_2": {
+    "mean_percent": [
+     -11.565,
+     -14.226
+    ],
+    "interval_95_low": [
+     -15.347,
+     -18.57
+    ],
+    "interval_95_high": [
+     -7.614,
+     -9.65
+    ]
+   },
+   "claude_opus_5_6 vs tirex_2 with almanac": {
+    "mean_percent": [
+     -3.604,
+     -4.585
+    ],
+    "interval_95_low": [
+     -5.485,
+     -6.644
+    ],
+    "interval_95_high": [
+     -1.685,
+     -2.479
+    ]
+   },
+   "claude_opus_5_6 vs chronos_bolt_base": {
+    "mean_percent": [
+     -14.924,
+     -19.937
+    ],
+    "interval_95_low": [
+     -18.422,
+     -24.257
+    ],
+    "interval_95_high": [
+     -11.276,
+     -15.37
+    ]
+   },
+   "claude_opus_5_6 vs chronos_bolt_base with almanac": {
+    "mean_percent": [
+     -8.051,
+     -11.627
+    ],
+    "interval_95_low": [
+     -9.979,
+     -14.397
+    ],
+    "interval_95_high": [
+     -6.081,
+     -8.767
+    ]
+   },
+   "claude_opus_5_6 vs seasonal naive": {
+    "mean_percent": [
+     -33.024,
+     -48.633
+    ],
+    "interval_95_low": [
+     -37.172,
+     -52.236
+    ],
+    "interval_95_high": [
+     -28.601,
+     -44.757
+    ]
+   },
+   "claude_opus_5_6 vs chronos_2 fine-tuned": {
+    "mean_percent": [
+     -14.174,
+     -17.492
+    ],
+    "interval_95_low": [
+     -17.85,
+     -22.042
+    ],
+    "interval_95_high": [
+     -10.333,
+     -12.677
+    ]
+   },
+   "claude_opus_5_6 vs chronos_2 fine-tuned, with almanac": {
+    "mean_percent": [
+     -7.009,
+     -8.488
+    ],
+    "interval_95_low": [
+     -9.531,
+     -11.672
+    ],
+    "interval_95_high": [
+     -4.417,
+     -5.188
+    ]
+   },
+   "gpt_6_3_astra vs refined": {
+    "mean_percent": [
+     -10.15,
+     -12.23
+    ],
+    "interval_95_low": [
+     -13.268,
+     -16.404
+    ],
+    "interval_95_high": [
+     -6.919,
+     -7.847
+    ]
+   },
+   "gpt_6_3_astra vs refined with almanac": {
+    "mean_percent": [
+     -2.719,
+     -2.92
+    ],
+    "interval_95_low": [
+     -4.093,
+     -4.52
+    ],
+    "interval_95_high": [
+     -1.326,
+     -1.294
+    ]
+   },
+   "gpt_6_3_astra vs combined with almanac": {
+    "mean_percent": [
+     -2.435,
+     -2.387
+    ],
+    "interval_95_low": [
+     -3.995,
+     -4.067
+    ],
+    "interval_95_high": [
+     -0.849,
+     -0.678
+    ]
+   },
+   "gpt_6_3_astra vs chronos_2": {
+    "mean_percent": [
+     -11.874,
+     -13.911
+    ],
+    "interval_95_low": [
+     -15.122,
+     -17.878
+    ],
+    "interval_95_high": [
+     -8.503,
+     -9.752
+    ]
+   },
+   "gpt_6_3_astra vs chronos_2 with almanac": {
+    "mean_percent": [
+     -5.019,
+     -5.355
+    ],
+    "interval_95_low": [
+     -7.141,
+     -7.658
+    ],
+    "interval_95_high": [
+     -2.849,
+     -2.995
+    ]
+   },
+   "gpt_6_3_astra vs chronos_3_large": {
+    "mean_percent": [
+     -6.675,
+     -8.252
+    ],
+    "interval_95_low": [
+     -9.717,
+     -12.006
+    ],
+    "interval_95_high": [
+     -3.53,
+     -4.339
+    ]
+   },
+   "gpt_6_3_astra vs chronos_3_large with almanac": {
+    "mean_percent": [
+     -0.578,
+     -0.664
+    ],
+    "interval_95_low": [
+     -2.081,
+     -2.397
+    ],
+    "interval_95_high": [
+     0.948,
+     1.1
+    ]
+   },
+   "gpt_6_3_astra vs chronos_3_tiny": {
+    "mean_percent": [
+     -9.167,
+     -11.482
+    ],
+    "interval_95_low": [
+     -12.565,
+     -15.692
+    ],
+    "interval_95_high": [
+     -5.637,
+     -7.063
+    ]
+   },
+   "gpt_6_3_astra vs chronos_3_tiny with almanac": {
+    "mean_percent": [
+     -1.978,
+     -2.337
+    ],
+    "interval_95_low": [
+     -3.691,
+     -4.166
+    ],
+    "interval_95_high": [
+     -0.233,
+     -0.474
+    ]
+   },
+   "gpt_6_3_astra vs toto_2": {
+    "mean_percent": [
+     -10.427,
+     -12.691
+    ],
+    "interval_95_low": [
+     -14.185,
+     -17.076
+    ],
+    "interval_95_high": [
+     -6.505,
+     -8.075
+    ]
+   },
+   "gpt_6_3_astra vs toto_2 with almanac": {
+    "mean_percent": [
+     -3.04,
+     -3.793
+    ],
+    "interval_95_low": [
+     -4.949,
+     -5.907
+    ],
+    "interval_95_high": [
+     -1.092,
+     -1.631
+    ]
+   },
+   "gpt_6_3_astra vs tirex_2": {
+    "mean_percent": [
+     -11.048,
+     -13.375
+    ],
+    "interval_95_low": [
+     -14.69,
+     -17.624
+    ],
+    "interval_95_high": [
+     -7.249,
+     -8.908
+    ]
+   },
+   "gpt_6_3_astra vs tirex_2 with almanac": {
+    "mean_percent": [
+     -3.04,
+     -3.638
+    ],
+    "interval_95_low": [
+     -4.924,
+     -5.684
+    ],
+    "interval_95_high": [
+     -1.119,
+     -1.547
+    ]
+   },
+   "gpt_6_3_astra vs chronos_bolt_base": {
+    "mean_percent": [
+     -14.426,
+     -19.143
+    ],
+    "interval_95_low": [
+     -17.868,
+     -23.4
+    ],
+    "interval_95_high": [
+     -10.84,
+     -14.649
+    ]
+   },
+   "gpt_6_3_astra vs chronos_bolt_base with almanac": {
+    "mean_percent": [
+     -7.513,
+     -10.75
+    ],
+    "interval_95_low": [
+     -9.562,
+     -13.549
+    ],
+    "interval_95_high": [
+     -5.417,
+     -7.861
+    ]
+   },
+   "gpt_6_3_astra vs seasonal naive": {
+    "mean_percent": [
+     -32.632,
+     -48.123
+    ],
+    "interval_95_low": [
+     -36.931,
+     -51.883
+    ],
+    "interval_95_high": [
+     -28.04,
+     -44.069
+    ]
+   },
+   "gpt_6_3_astra vs chronos_2 fine-tuned": {
+    "mean_percent": [
+     -13.672,
+     -16.674
+    ],
+    "interval_95_low": [
+     -17.308,
+     -21.153
+    ],
+    "interval_95_high": [
+     -9.876,
+     -11.94
+    ]
+   },
+   "gpt_6_3_astra vs chronos_2 fine-tuned, with almanac": {
+    "mean_percent": [
+     -6.465,
+     -7.58
+    ],
+    "interval_95_low": [
+     -8.996,
+     -10.676
+    ],
+    "interval_95_high": [
+     -3.864,
+     -4.376
+    ]
+   }
+  },
+  "by_source_vs_refined_with_almanac": {
+   "set4_aurn": [
+    -5.24,
+    -4.005
+   ],
+   "set4_swiss_radiation": [
+    -0.606,
+    -5.215
+   ],
+   "set4_ndbc": [
+    2.583,
+    0.938
+   ],
+   "set5_fmi": [
+    -1.839,
+    -2.359
+   ],
+   "set5_geo": [
+    -4.478,
+    -5.714
+   ],
+   "set4_bafu": [
+    -1.191,
+    -0.326
+   ],
+   "set4_pvlive": [
+    1.592,
+    -4.51
+   ],
+   "set5_neso": [
+    -1.86,
+    -3.229
+   ],
+   "set5_xema": [
+    -1.884,
+    -3.114
+   ],
+   "set4_opw": [
+    -4.801,
+    -8.403
+   ],
+   "set5_bologna": [
+    -3.246,
+    -1.962
+   ],
+   "set5_imo": [
+    -4.794,
+    -5.506
+   ],
+   "set5_elhub": [
+    -1.688,
+    -1.327
+   ],
+   "set5_moco": [
+    -1.072,
+    -1.169
+   ],
+   "set4_bfs": [
+    -3.64,
+    -3.305
+   ],
+   "set4_gfz": [
+    2.646,
+    1.464
+   ],
+   "set5_nola": [
+    -3.517,
+    -3.806
+   ],
+   "set4_smhi_flow": [
+    -4.866,
+    1.988
+   ],
+   "set4_calgary": [
+    -2.142,
+    -2.089
+   ],
+   "set5_vmm": [
+    0.361,
+    2.109
+   ],
+   "set5_boston": [
+    -5.411,
+    -7.111
+   ],
+   "set5_mf": [
+    -6.869,
+    -6.961
+   ],
+   "set4_edmonton": [
+    -4.049,
+    -4.428
+   ],
+   "set4_geonet": [
+    1.156,
+    -1.055
+   ],
+   "set5_fuelwatch": [
+    -4.107,
+    -4.661
+   ],
+   "set4_zurich": [
+    -7.343,
+    -8.379
+   ],
+   "set4_npm": [
+    -19.055,
+    -20.318
+   ],
+   "set4_sepa": [
+    -5.487,
+    -7.018
+   ],
+   "set4_vancouver": [
+    -6.49,
+    -6.676
+   ],
+   "set5_la": [
+    -5.22,
+    -4.27
+   ],
+   "set4_ieso": [
+    -1.908,
+    -3.364
+   ],
+   "set4_nyc": [
+    -2.005,
+    -2.096
+   ],
+   "set5_austin": [
+    3.927,
+    4.517
+   ],
+   "set5_eccc": [
+    0.078,
+    -0.232
+   ],
+   "set5_nea": [
+    0.645,
+    0.91
+   ],
+   "set5_usbr": [
+    -10.46,
+    -2.018
+   ],
+   "set5_nantes": [
+    -13.864,
+    -17.385
+   ],
+   "set5_lt": [
+    -5.729,
+    -6.904
+   ],
+   "set4_brussels": [
+    -7.215,
+    -6.79
+   ],
+   "set5_france": [
+    6.925,
+    9.504
+   ],
+   "set5_oslo": [
+    -1.881,
+    -3.132
+   ],
+   "set4_smhi_humidity": [
+    -1.197,
+    -2.332
+   ],
+   "set5_uscrn": [
+    -6.666,
+    -6.059
+   ],
+   "set4_sf": [
+    -2.241,
+    -2.291
+   ],
+   "set4_montreal": [
+    -2.323,
+    -1.687
+   ],
+   "set5_rmi": [
+    -11.708,
+    -10.729
+   ],
+   "set4_norway": [
+    -3.998,
+    -7.85
+   ],
+   "set4_mta": [
+    -16.806,
+    -20.125
+   ],
+   "set5_jma": [
+    -1.853,
+    -2.617
+   ],
+   "set4_seattle": [
+    -0.686,
+    -0.826
+   ],
+   "set5_kcmo": [
+    -2.406,
+    -2.285
+   ],
+   "set4_elia": [
+    -5.806,
+    -11.402
+   ],
+   "set4_swiss_temperature": [
+    -5.677,
+    -5.956
+   ],
+   "set5_eredes": [
+    -1.822,
+    -4.142
+   ]
+  }
+ },
+ "programs_around_other_forecasters_on_recent_sources": {
+  "chronos_bolt_base": {
+   "mean_percent": [
+    -8.34,
+    -11.369
+   ],
+   "interval_95_low": [
+    -10.194,
+    -14.036
+   ],
+   "interval_95_high": [
+    -6.447,
+    -8.618
+   ]
+  },
+  "chronos_2": {
+   "mean_percent": [
+    -5.996,
+    -6.566
+   ],
+   "interval_95_low": [
+    -7.767,
+    -8.548
+   ],
+   "interval_95_high": [
+    -4.19,
+    -4.541
+   ]
+  },
+  "tirex_2": {
+   "mean_percent": [
+    -4.142,
+    -5.069
+   ],
+   "interval_95_low": [
+    -5.778,
+    -6.846
+   ],
+   "interval_95_high": [
+    -2.477,
+    -3.258
+   ]
+  },
+  "toto_2": {
+   "mean_percent": [
+    -4.386,
+    -5.152
+   ],
+   "interval_95_low": [
+    -6.01,
+    -6.829
+   ],
+   "interval_95_high": [
+    -2.733,
+    -3.444
+   ]
+  },
+  "chronos_3_tiny": {
+   "mean_percent": [
+    -3.424,
+    -4.036
+   ],
+   "interval_95_low": [
+    -4.785,
+    -5.47
+   ],
+   "interval_95_high": [
+    -2.042,
+    -2.581
+   ]
+  },
+  "chronos_3_large": {
+   "mean_percent": [
+    -2.3,
+    -2.698
+   ],
+   "interval_95_low": [
+    -3.511,
+    -4.031
+   ],
+   "interval_95_high": [
+    -1.073,
+    -1.345
+   ]
+  }
+ },
+ "direct_forecasts_by_claude_opus_5_6_vs_programs": {
+  "sources": 18,
+  "mean_percent": [
+   -1.075,
+   0.43
+  ],
+  "interval_95_low": [
+   -4.274,
+   -2.178
+  ],
+  "interval_95_high": [
+   2.231,
+   3.109
+  ]
+ },
+ "long_horizon_with_longer_history": {
+  "metric": "MSE",
+  "note": "Chronos-2 and the refined forecaster read the last 8,192 steps before each forecast. The tailored programs of long_horizon_history read everything before midnight of the day of the forecast and start from the refined forecaster with 8,192 steps. For Chronos-2 the best of its four outputs is taken on each dataset, and with the almanac the average of its nine quantiles. The entries around Chronos-2 use the same tailored programs, which then start from Chronos-2 with 8,192 steps and the almanac instead of the refined forecaster.",
+  "by_dataset": {
+   "E_bdg-2_bear": {
+    "chronos_2_with_8192_steps": 0.27960249885958366,
+    "refined_with_8192_steps": 0.2909329004218065,
+    "tailored_with_the_whole_past": 0.222807247191697,
+    "tailored_claude_opus_5_6": 0.2293595643442523,
+    "tailored_gpt_6_3_astra": 0.22823399729046057,
+    "chronos_2_with_8192_steps_and_almanac": 0.25559577507310677,
+    "tailored_around_chronos_2": 0.21920874849218416,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.2257398406738375,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.2259982192220147
+   },
+   "E_hog": {
+    "chronos_2_with_8192_steps": 0.37120231908373447,
+    "refined_with_8192_steps": 0.4007072378302488,
+    "tailored_with_the_whole_past": 0.34788180503894606,
+    "tailored_claude_opus_5_6": 0.34550139249127254,
+    "tailored_gpt_6_3_astra": 0.36287445886973946,
+    "chronos_2_with_8192_steps_and_almanac": 0.41637647848471315,
+    "tailored_around_chronos_2": 0.36846619813992687,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.3779023440204651,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.3755056653851132
+   },
+   "E_lcl": {
+    "chronos_2_with_8192_steps": 0.6032562718572382,
+    "refined_with_8192_steps": 0.6196256258183399,
+    "tailored_with_the_whole_past": 0.5956940689199821,
+    "tailored_claude_opus_5_6": 0.6049099171678883,
+    "tailored_gpt_6_3_astra": 0.5945570157025754,
+    "chronos_2_with_8192_steps_and_almanac": 0.605870638532727,
+    "tailored_around_chronos_2": 0.5894456755875753,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.5958588944885664,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.5914558628215258
+   },
+   "E_borealis": {
+    "chronos_2_with_8192_steps": 1.06410955910661,
+    "refined_with_8192_steps": 0.9998944615915089,
+    "tailored_with_the_whole_past": 0.9813059677447509,
+    "tailored_claude_opus_5_6": 0.9956016825100169,
+    "tailored_gpt_6_3_astra": 1.0150605891279403,
+    "chronos_2_with_8192_steps_and_almanac": 1.0493758664576147,
+    "tailored_around_chronos_2": 1.0151086166829315,
+    "tailored_around_chronos_2_claude_opus_5_6": 1.0232990736037715,
+    "tailored_around_chronos_2_gpt_6_3_astra": 1.0489827648454908
+   },
+   "E_gfc17_load": {
+    "chronos_2_with_8192_steps": 0.2510065518037423,
+    "refined_with_8192_steps": 0.2678047489679425,
+    "tailored_with_the_whole_past": 0.19328056256817275,
+    "tailored_claude_opus_5_6": 0.19644011430993746,
+    "tailored_gpt_6_3_astra": 0.19503964670686147,
+    "chronos_2_with_8192_steps_and_almanac": 0.22833759723566277,
+    "tailored_around_chronos_2": 0.1924028560313752,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.19549065867389162,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.19438343156878876
+   },
+   "E_sceaux": {
+    "chronos_2_with_8192_steps": 0.6306664064936001,
+    "refined_with_8192_steps": 0.5906300763147423,
+    "tailored_with_the_whole_past": 0.5362366692400511,
+    "tailored_claude_opus_5_6": 0.5407946598583889,
+    "tailored_gpt_6_3_astra": 0.5484959679764984,
+    "chronos_2_with_8192_steps_and_almanac": 0.6084651113743568,
+    "tailored_around_chronos_2": 0.5365487751898992,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.5397889399327308,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.5509772070998286
+   },
+   "E_azure_vm_traces_2017": {
+    "chronos_2_with_8192_steps": 2.2076083999352694,
+    "refined_with_8192_steps": 2.6009853108301195,
+    "tailored_with_the_whole_past": 2.2683197412652745,
+    "tailored_claude_opus_5_6": 2.3412552335414607,
+    "tailored_gpt_6_3_astra": 2.279861143224814,
+    "chronos_2_with_8192_steps_and_almanac": 2.225372016966626,
+    "tailored_around_chronos_2": 2.2143330445181006,
+    "tailored_around_chronos_2_claude_opus_5_6": 2.218149889297331,
+    "tailored_around_chronos_2_gpt_6_3_astra": 2.235932539382655
+   },
+   "ETTh1": {
+    "chronos_2_with_8192_steps": 0.4073976652365232,
+    "refined_with_8192_steps": 0.3877727891154945,
+    "tailored_with_the_whole_past": 0.37104994121662443,
+    "tailored_claude_opus_5_6": 0.3908717519464099,
+    "tailored_gpt_6_3_astra": 0.37303952621554937,
+    "chronos_2_with_8192_steps_and_almanac": 0.40297892457004725,
+    "tailored_around_chronos_2": 0.3712363687876885,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.39545229447601205,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.3722302035378141
+   },
+   "ETTh2": {
+    "chronos_2_with_8192_steps": 0.328486116082082,
+    "refined_with_8192_steps": 0.3364465840445753,
+    "tailored_with_the_whole_past": 0.3186501938952546,
+    "tailored_claude_opus_5_6": 0.3188709120654988,
+    "tailored_gpt_6_3_astra": 0.333166259280509,
+    "chronos_2_with_8192_steps_and_almanac": 0.3226973230270517,
+    "tailored_around_chronos_2": 0.313322760606187,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.31557025068272293,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.3307129694699016
+   },
+   "ETTm1": {
+    "chronos_2_with_8192_steps": 0.3399130276871839,
+    "refined_with_8192_steps": 0.31977250235494586,
+    "tailored_with_the_whole_past": 0.28905838045656895,
+    "tailored_claude_opus_5_6": 0.2977015045086353,
+    "tailored_gpt_6_3_astra": 0.2866301816227008,
+    "chronos_2_with_8192_steps_and_almanac": 0.34326487427230146,
+    "tailored_around_chronos_2": 0.29744133320570565,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.3149050181616818,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.2894477541136965
+   },
+   "ETTm2": {
+    "chronos_2_with_8192_steps": 0.24221233015949828,
+    "refined_with_8192_steps": 0.23323578282245838,
+    "tailored_with_the_whole_past": 0.23228465990573047,
+    "tailored_claude_opus_5_6": 0.22923035999768582,
+    "tailored_gpt_6_3_astra": 0.24414268501181074,
+    "chronos_2_with_8192_steps_and_almanac": 0.23965097184353357,
+    "tailored_around_chronos_2": 0.23052693779470984,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.2289488128071141,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.2431153782816673
+   },
+   "Weather": {
+    "chronos_2_with_8192_steps": 0.21847438868770805,
+    "refined_with_8192_steps": 0.20639865079103564,
+    "tailored_with_the_whole_past": 0.1946550240804059,
+    "tailored_claude_opus_5_6": 0.19777158381607068,
+    "tailored_gpt_6_3_astra": 0.1932452582153948,
+    "chronos_2_with_8192_steps_and_almanac": 0.21878134252387763,
+    "tailored_around_chronos_2": 0.1973626419405337,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.2032721681793794,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.1962419263199316
+   },
+   "ECL": {
+    "chronos_2_with_8192_steps": 0.15028721855964644,
+    "refined_with_8192_steps": 0.15539197660717188,
+    "tailored_with_the_whole_past": 0.1294796897561161,
+    "tailored_claude_opus_5_6": 0.13126556686072405,
+    "tailored_gpt_6_3_astra": 0.1327605235380647,
+    "chronos_2_with_8192_steps_and_almanac": 0.1477228845043256,
+    "tailored_around_chronos_2": 0.12785714020576178,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.1326865344660335,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.1312455714263626
+   },
+   "Traffic": {
+    "chronos_2_with_8192_steps": 0.3833265922769652,
+    "refined_with_8192_steps": 0.3930140381160588,
+    "tailored_with_the_whole_past": 0.31211969558364916,
+    "tailored_claude_opus_5_6": 0.3202557978511076,
+    "tailored_gpt_6_3_astra": 0.3125812250652554,
+    "chronos_2_with_8192_steps_and_almanac": 0.3509432971961046,
+    "tailored_around_chronos_2": 0.30856070251566164,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.3149391485119419,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.31072977881825276
+   },
+   "PEMS03": {
+    "chronos_2_with_8192_steps": 0.15700871118022003,
+    "refined_with_8192_steps": 0.12741825259822362,
+    "tailored_with_the_whole_past": 0.08683230557384064,
+    "tailored_claude_opus_5_6": 0.08925643700138035,
+    "tailored_gpt_6_3_astra": 0.09504174485056278,
+    "chronos_2_with_8192_steps_and_almanac": 0.11856065296650328,
+    "tailored_around_chronos_2": 0.08718612619909005,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.09447615009652605,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.0950417448505628
+   },
+   "PEMS04": {
+    "chronos_2_with_8192_steps": 0.13655518200828362,
+    "refined_with_8192_steps": 0.10769452121319129,
+    "tailored_with_the_whole_past": 0.08457763744409987,
+    "tailored_claude_opus_5_6": 0.0883085424848056,
+    "tailored_gpt_6_3_astra": 0.08561028296741469,
+    "chronos_2_with_8192_steps_and_almanac": 0.11784260516881034,
+    "tailored_around_chronos_2": 0.08414837745529608,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.0886241272531895,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.08561028296741471
+   },
+   "PEMS07": {
+    "chronos_2_with_8192_steps": 0.09241108956592056,
+    "refined_with_8192_steps": 0.07917054984898135,
+    "tailored_with_the_whole_past": 0.07047582177770269,
+    "tailored_claude_opus_5_6": 0.07502306608397549,
+    "tailored_gpt_6_3_astra": 0.07330355029928608,
+    "chronos_2_with_8192_steps_and_almanac": 0.0922800093024101,
+    "tailored_around_chronos_2": 0.06982548101029297,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.07595459724586666,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.0733849886081556
+   },
+   "PEMS08": {
+    "chronos_2_with_8192_steps": 0.15278726727960543,
+    "refined_with_8192_steps": 0.12885669337273598,
+    "tailored_with_the_whole_past": 0.14683723059858922,
+    "tailored_claude_opus_5_6": 0.21688746135992187,
+    "tailored_gpt_6_3_astra": 0.1216687096728009,
+    "chronos_2_with_8192_steps_and_almanac": 0.15361623003279656,
+    "tailored_around_chronos_2": 0.14627689467632968,
+    "tailored_around_chronos_2_claude_opus_5_6": 0.21127037841062604,
+    "tailored_around_chronos_2_gpt_6_3_astra": 0.12642493283649817
+   }
+  }
+ },
+ "written_without_a_description": {
+  "note": "Claude Opus 5.6 wrote these programs without the description of the source, without the almanac and with changed scales and years. The entries with a description are its programs of recent_sources.",
+  "sources": 54,
+  "comparisons": {
+   "without description vs refined": {
+    "mean_percent": [
+     -8.69,
+     -10.43
+    ],
+    "interval_95_low": [
+     -11.96,
+     -14.54
+    ],
+    "interval_95_high": [
+     -5.3,
+     -6.11
+    ]
+   },
+   "with description vs refined": {
+    "mean_percent": [
+     -10.67,
+     -13.09
+    ],
+    "interval_95_low": [
+     -13.93,
+     -17.37
+    ],
+    "interval_95_high": [
+     -7.29,
+     -8.59
+    ]
+   },
+   "without description vs chronos_2": {
+    "mean_percent": [
+     -10.44,
+     -12.14
+    ],
+    "interval_95_low": [
+     -13.93,
+     -16.23
+    ],
+    "interval_95_high": [
+     -6.82,
+     -7.86
+    ]
+   },
+   "with description vs chronos_2": {
+    "mean_percent": [
+     -12.39,
+     -14.76
+    ],
+    "interval_95_low": [
+     -15.74,
+     -18.87
+    ],
+    "interval_95_high": [
+     -8.9,
+     -10.43
+    ]
+   }
+  }
+ }
+}

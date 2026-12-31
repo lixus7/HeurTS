@@ -1,0 +1,10446 @@
+{
+  "pvlive": [
+    {
+      "series": [
+        "10"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 52.2,
+        "lon": 0.65
+      },
+      "scale": "ratio",
+      "months": [
+        0.94,
+        1.6,
+        2.55,
+        3.68,
+        4.15,
+        4.22,
+        4.15,
+        3.68,
+        2.9,
+        1.94,
+        1.12,
+        0.77
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "11"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 52.95,
+        "lon": -0.9
+      },
+      "scale": "ratio",
+      "months": [
+        0.83,
+        1.47,
+        2.42,
+        3.55,
+        4.04,
+        4.1,
+        3.98,
+        3.49,
+        2.73,
+        1.8,
+        1.0,
+        0.66
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "12"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 51.51,
+        "lon": -0.11
+      },
+      "scale": "ratio",
+      "months": [
+        0.93,
+        1.56,
+        2.46,
+        3.54,
+        3.95,
+        4.04,
+        4.0,
+        3.56,
+        2.84,
+        1.91,
+        1.12,
+        0.78
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "13"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 53.14,
+        "lon": -3.05
+      },
+      "scale": "ratio",
+      "months": [
+        0.76,
+        1.39,
+        2.35,
+        3.51,
+        4.04,
+        4.01,
+        3.8,
+        3.29,
+        2.57,
+        1.64,
+        0.92,
+        0.59
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "14"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 52.48,
+        "lon": -2.13
+      },
+      "scale": "ratio",
+      "months": [
+        0.84,
+        1.45,
+        2.42,
+        3.55,
+        4.02,
+        4.06,
+        3.88,
+        3.45,
+        2.68,
+        1.78,
+        1.02,
+        0.67
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "15"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 54.96,
+        "lon": -1.66
+      },
+      "scale": "ratio",
+      "months": [
+        0.68,
+        1.29,
+        2.29,
+        3.49,
+        4.02,
+        3.99,
+        3.72,
+        3.21,
+        2.49,
+        1.53,
+        0.81,
+        0.49
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "16"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 53.81,
+        "lon": -2.56
+      },
+      "scale": "ratio",
+      "months": [
+        0.68,
+        1.25,
+        2.22,
+        3.37,
+        3.91,
+        3.88,
+        3.63,
+        3.14,
+        2.4,
+        1.49,
+        0.81,
+        0.49
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "17"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 57.15,
+        "lon": -3.65
+      },
+      "scale": "ratio",
+      "months": [
+        0.48,
+        1.09,
+        2.12,
+        3.35,
+        3.98,
+        3.84,
+        3.51,
+        2.99,
+        2.14,
+        1.25,
+        0.59,
+        0.33
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "18"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 55.91,
+        "lon": -3.62
+      },
+      "scale": "ratio",
+      "months": [
+        0.58,
+        1.18,
+        2.17,
+        3.39,
+        3.96,
+        3.9,
+        3.6,
+        3.08,
+        2.32,
+        1.38,
+        0.71,
+        0.41
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "19"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 51.13,
+        "lon": 0.38
+      },
+      "scale": "ratio",
+      "months": [
+        1.05,
+        1.72,
+        2.65,
+        3.82,
+        4.31,
+        4.42,
+        4.36,
+        3.9,
+        3.07,
+        2.06,
+        1.24,
+        0.89
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "20"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 51.36,
+        "lon": -1.36
+      },
+      "scale": "ratio",
+      "months": [
+        0.98,
+        1.63,
+        2.59,
+        3.74,
+        4.2,
+        4.29,
+        4.18,
+        3.73,
+        2.96,
+        1.99,
+        1.17,
+        0.81
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "21"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 51.69,
+        "lon": -3.65
+      },
+      "scale": "ratio",
+      "months": [
+        0.88,
+        1.52,
+        2.5,
+        3.69,
+        4.21,
+        4.2,
+        3.98,
+        3.55,
+        2.82,
+        1.82,
+        1.04,
+        0.72
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "22"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 50.83,
+        "lon": -3.5
+      },
+      "scale": "ratio",
+      "months": [
+        1.01,
+        1.68,
+        2.68,
+        3.86,
+        4.36,
+        4.36,
+        4.21,
+        3.8,
+        3.09,
+        2.03,
+        1.19,
+        0.84
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "23"
+      ],
+      "clock": "sun",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": {
+        "lat": 53.78,
+        "lon": -1.19
+      },
+      "scale": "ratio",
+      "months": [
+        0.76,
+        1.41,
+        2.38,
+        3.52,
+        4.03,
+        4.06,
+        3.84,
+        3.38,
+        2.63,
+        1.7,
+        0.92,
+        0.58
+      ],
+      "sure_months": 0.91,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "smhi_humidity": [
+    {
+      "series": [
+        "9013"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        87.0,
+        85.0,
+        81.0,
+        75.0,
+        71.0,
+        72.0,
+        76.0,
+        79.0,
+        83.0,
+        86.0,
+        89.0,
+        89.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "25080"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        81.0,
+        80.0,
+        77.0,
+        73.0,
+        66.0,
+        65.0,
+        70.0,
+        76.0,
+        81.0,
+        84.0,
+        84.0,
+        82.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "62040"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        86.0,
+        84.0,
+        80.0,
+        74.0,
+        72.0,
+        74.0,
+        76.0,
+        77.0,
+        81.0,
+        84.0,
+        87.0,
+        88.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "66110"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        87.0,
+        86.0,
+        84.0,
+        80.0,
+        78.0,
+        79.0,
+        81.0,
+        81.0,
+        82.0,
+        84.0,
+        87.0,
+        88.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "83420"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        87.0,
+        85.0,
+        82.0,
+        77.0,
+        74.0,
+        75.0,
+        78.0,
+        79.0,
+        82.0,
+        85.0,
+        88.0,
+        88.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "96560"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        87.0,
+        84.0,
+        78.0,
+        69.0,
+        64.0,
+        68.0,
+        73.0,
+        78.0,
+        83.0,
+        87.0,
+        89.0,
+        89.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "99450"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        86.0,
+        85.0,
+        84.0,
+        81.0,
+        79.0,
+        80.0,
+        82.0,
+        82.0,
+        82.0,
+        83.0,
+        85.0,
+        86.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "106570"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        87.0,
+        84.0,
+        79.0,
+        70.0,
+        65.0,
+        69.0,
+        74.0,
+        80.0,
+        85.0,
+        88.0,
+        90.0,
+        89.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "114140"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        86.0,
+        83.0,
+        77.0,
+        69.0,
+        63.0,
+        67.0,
+        73.0,
+        79.0,
+        84.0,
+        88.0,
+        89.0,
+        88.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "123060"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        85.0,
+        82.0,
+        76.0,
+        70.0,
+        65.0,
+        68.0,
+        74.0,
+        80.0,
+        85.0,
+        88.0,
+        88.0,
+        86.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "139260"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        85.0,
+        83.0,
+        81.0,
+        78.0,
+        76.0,
+        77.0,
+        80.0,
+        81.0,
+        82.0,
+        84.0,
+        86.0,
+        86.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "147090"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        85.0,
+        82.0,
+        77.0,
+        69.0,
+        64.0,
+        67.0,
+        73.0,
+        79.0,
+        84.0,
+        87.0,
+        88.0,
+        86.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "161710"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        84.0,
+        83.0,
+        82.0,
+        79.0,
+        76.0,
+        78.0,
+        81.0,
+        82.0,
+        83.0,
+        84.0,
+        86.0,
+        85.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "167710"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        83.0,
+        81.0,
+        77.0,
+        71.0,
+        66.0,
+        66.0,
+        72.0,
+        78.0,
+        83.0,
+        86.0,
+        86.0,
+        84.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "173900"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        85.0,
+        83.0,
+        78.0,
+        71.0,
+        64.0,
+        66.0,
+        72.0,
+        79.0,
+        84.0,
+        87.0,
+        88.0,
+        86.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "182810"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        84.0,
+        82.0,
+        77.0,
+        71.0,
+        65.0,
+        66.0,
+        72.0,
+        79.0,
+        84.0,
+        87.0,
+        87.0,
+        85.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "192840"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        83.0,
+        81.0,
+        77.0,
+        71.0,
+        66.0,
+        65.0,
+        71.0,
+        78.0,
+        83.0,
+        86.0,
+        86.0,
+        84.0
+      ],
+      "sure_months": 0.57,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "swiss_radiation": [
+    {
+      "series": [
+        "ABO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.49,
+        "lon": 7.56
+      },
+      "scale": "ratio",
+      "months": [
+        54.0,
+        90.0,
+        141.0,
+        177.0,
+        199.0,
+        213.0,
+        222.0,
+        192.0,
+        151.0,
+        104.0,
+        62.0,
+        43.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "ARO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.78,
+        "lon": 9.68
+      },
+      "scale": "ratio",
+      "months": [
+        73.0,
+        114.0,
+        167.0,
+        202.0,
+        216.0,
+        231.0,
+        233.0,
+        207.0,
+        165.0,
+        120.0,
+        82.0,
+        62.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "BEZ"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.56,
+        "lon": 8.23
+      },
+      "scale": "ratio",
+      "months": [
+        35.0,
+        64.0,
+        113.0,
+        160.0,
+        189.0,
+        211.0,
+        216.0,
+        184.0,
+        132.0,
+        79.0,
+        41.0,
+        28.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "BOL"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.62,
+        "lon": 7.38
+      },
+      "scale": "ratio",
+      "months": [
+        43.0,
+        77.0,
+        132.0,
+        174.0,
+        193.0,
+        211.0,
+        220.0,
+        188.0,
+        145.0,
+        95.0,
+        51.0,
+        34.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "CGI"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.4,
+        "lon": 6.23
+      },
+      "scale": "ratio",
+      "months": [
+        45.0,
+        80.0,
+        132.0,
+        179.0,
+        212.0,
+        237.0,
+        244.0,
+        210.0,
+        158.0,
+        101.0,
+        54.0,
+        37.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "CIM"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.17,
+        "lon": 8.79
+      },
+      "scale": "ratio",
+      "months": [
+        86.0,
+        122.0,
+        168.0,
+        191.0,
+        211.0,
+        236.0,
+        247.0,
+        215.0,
+        171.0,
+        123.0,
+        88.0,
+        75.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "DEM"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.35,
+        "lon": 7.33
+      },
+      "scale": "ratio",
+      "months": [
+        36.0,
+        67.0,
+        117.0,
+        164.0,
+        188.0,
+        212.0,
+        219.0,
+        186.0,
+        135.0,
+        82.0,
+        43.0,
+        29.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "EGO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.18,
+        "lon": 8.0
+      },
+      "scale": "ratio",
+      "months": [
+        36.0,
+        68.0,
+        117.0,
+        164.0,
+        190.0,
+        212.0,
+        218.0,
+        186.0,
+        135.0,
+        82.0,
+        43.0,
+        29.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "FAH"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.42,
+        "lon": 6.94
+      },
+      "scale": "ratio",
+      "months": [
+        42.0,
+        76.0,
+        124.0,
+        168.0,
+        194.0,
+        219.0,
+        223.0,
+        192.0,
+        143.0,
+        91.0,
+        50.0,
+        35.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "GLA"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.03,
+        "lon": 9.07
+      },
+      "scale": "ratio",
+      "months": [
+        29.0,
+        60.0,
+        111.0,
+        153.0,
+        178.0,
+        194.0,
+        202.0,
+        168.0,
+        116.0,
+        67.0,
+        34.0,
+        23.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "GRH"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.57,
+        "lon": 8.33
+      },
+      "scale": "ratio",
+      "months": [
+        67.0,
+        106.0,
+        164.0,
+        202.0,
+        217.0,
+        228.0,
+        234.0,
+        204.0,
+        161.0,
+        110.0,
+        73.0,
+        55.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "HAI"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.65,
+        "lon": 9.02
+      },
+      "scale": "ratio",
+      "months": [
+        40.0,
+        73.0,
+        120.0,
+        166.0,
+        193.0,
+        214.0,
+        218.0,
+        186.0,
+        137.0,
+        85.0,
+        47.0,
+        33.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "KLO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.48,
+        "lon": 8.54
+      },
+      "scale": "ratio",
+      "months": [
+        35.0,
+        66.0,
+        115.0,
+        163.0,
+        190.0,
+        211.0,
+        216.0,
+        183.0,
+        132.0,
+        79.0,
+        41.0,
+        28.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "LUG"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.0,
+        "lon": 8.96
+      },
+      "scale": "ratio",
+      "months": [
+        68.0,
+        104.0,
+        150.0,
+        177.0,
+        201.0,
+        226.0,
+        238.0,
+        206.0,
+        160.0,
+        110.0,
+        73.0,
+        56.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "MOA"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.24,
+        "lon": 8.23
+      },
+      "scale": "ratio",
+      "months": [
+        34.0,
+        65.0,
+        114.0,
+        160.0,
+        187.0,
+        207.0,
+        214.0,
+        181.0,
+        131.0,
+        79.0,
+        40.0,
+        27.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "MVE"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.3,
+        "lon": 7.46
+      },
+      "scale": "ratio",
+      "months": [
+        83.0,
+        121.0,
+        171.0,
+        203.0,
+        224.0,
+        246.0,
+        257.0,
+        228.0,
+        181.0,
+        134.0,
+        92.0,
+        72.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "PAY"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.81,
+        "lon": 6.94
+      },
+      "scale": "ratio",
+      "months": [
+        41.0,
+        76.0,
+        128.0,
+        176.0,
+        206.0,
+        228.0,
+        236.0,
+        201.0,
+        148.0,
+        93.0,
+        50.0,
+        34.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "PSI"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.54,
+        "lon": 8.23
+      },
+      "scale": "ratio",
+      "months": [
+        35.0,
+        65.0,
+        114.0,
+        161.0,
+        189.0,
+        211.0,
+        216.0,
+        184.0,
+        133.0,
+        80.0,
+        42.0,
+        28.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "RUE"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.43,
+        "lon": 7.88
+      },
+      "scale": "ratio",
+      "months": [
+        43.0,
+        77.0,
+        125.0,
+        167.0,
+        194.0,
+        217.0,
+        222.0,
+        191.0,
+        142.0,
+        91.0,
+        51.0,
+        36.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "SHA"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 47.69,
+        "lon": 8.62
+      },
+      "scale": "ratio",
+      "months": [
+        36.0,
+        67.0,
+        117.0,
+        165.0,
+        194.0,
+        216.0,
+        220.0,
+        188.0,
+        135.0,
+        81.0,
+        43.0,
+        29.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "SPF"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.95,
+        "lon": 8.02
+      },
+      "scale": "ratio",
+      "months": [
+        39.0,
+        71.0,
+        120.0,
+        160.0,
+        183.0,
+        200.0,
+        207.0,
+        178.0,
+        132.0,
+        82.0,
+        46.0,
+        31.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "TIT"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.77,
+        "lon": 8.42
+      },
+      "scale": "ratio",
+      "months": [
+        94.0,
+        138.0,
+        196.0,
+        233.0,
+        251.0,
+        260.0,
+        264.0,
+        233.0,
+        193.0,
+        147.0,
+        105.0,
+        83.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "VIO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.35,
+        "lon": 9.63
+      },
+      "scale": "ratio",
+      "months": [
+        38.0,
+        78.0,
+        138.0,
+        178.0,
+        205.0,
+        229.0,
+        238.0,
+        201.0,
+        143.0,
+        84.0,
+        43.0,
+        29.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "ZER"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": {
+        "lat": 46.03,
+        "lon": 7.75
+      },
+      "scale": "ratio",
+      "months": [
+        46.0,
+        86.0,
+        154.0,
+        206.0,
+        231.0,
+        249.0,
+        260.0,
+        222.0,
+        168.0,
+        104.0,
+        54.0,
+        36.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "sepa": [
+    {
+      "series": [
+        "635",
+        "14902",
+        "14945",
+        "15015"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.46,
+        0.45,
+        0.43,
+        0.39,
+        0.36,
+        0.34,
+        0.33,
+        0.34,
+        0.35,
+        0.39,
+        0.42,
+        0.45
+      ],
+      "sure_months": 0.28,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "14876",
+        "14922"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.25,
+        0.24,
+        0.23,
+        0.21,
+        0.2,
+        0.19,
+        0.19,
+        0.2,
+        0.2,
+        0.22,
+        0.23,
+        0.24
+      ],
+      "sure_months": 0.2,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "14964",
+        "14983",
+        "234174"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.59,
+        0.57,
+        0.55,
+        0.5,
+        0.45,
+        0.42,
+        0.4,
+        0.42,
+        0.46,
+        0.51,
+        0.55,
+        0.58
+      ],
+      "sure_months": 0.27,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "133062",
+        "133086",
+        "133108",
+        "133182",
+        "234289"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.81,
+        0.76,
+        0.68,
+        0.56,
+        0.49,
+        0.46,
+        0.45,
+        0.49,
+        0.54,
+        0.66,
+        0.74,
+        0.8
+      ],
+      "sure_months": 0.35,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "133131"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.93,
+        0.89,
+        0.79,
+        0.67,
+        0.57,
+        0.52,
+        0.52,
+        0.57,
+        0.62,
+        0.76,
+        0.86,
+        0.92
+      ],
+      "sure_months": 0.28,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "234217",
+        "234248"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.63,
+        0.61,
+        0.62,
+        0.64,
+        0.57,
+        0.47,
+        0.43,
+        0.45,
+        0.49,
+        0.57,
+        0.61,
+        0.63
+      ],
+      "sure_months": 0.28,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "133157",
+        "234315"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "327231"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": true,
+      "sun": null,
+      "scale": "add",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "aurn": [
+    {
+      "series": [
+        "BEDC",
+        "BMLD",
+        "LEAM",
+        "WIGS"
+      ],
+      "clock": "wall",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.22,
+        1.2,
+        1.21,
+        1.09,
+        0.94,
+        0.83,
+        0.77,
+        0.79,
+        0.91,
+        1.0,
+        1.17,
+        1.18
+      ],
+      "sure_months": 0.37,
+      "days": [
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 1.35
+        },
+        {
+          "date": "2026-11-07",
+          "like": "same",
+          "times": 1.23
+        },
+        {
+          "date": "2026-11-08",
+          "like": "same",
+          "times": 1.32
+        }
+      ],
+      "sure_days": 0.48
+    },
+    {
+      "series": [
+        "CHLG",
+        "DARF",
+        "HUL2",
+        "LVPT",
+        "ROED",
+        "SHDG",
+        "TRAN"
+      ],
+      "clock": "wall",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.23,
+        1.17,
+        1.15,
+        1.06,
+        0.94,
+        0.83,
+        0.77,
+        0.8,
+        0.91,
+        1.02,
+        1.21,
+        1.2
+      ],
+      "sure_months": 0.34,
+      "days": [
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 1.42
+        },
+        {
+          "date": "2026-11-06",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-11-07",
+          "like": "same",
+          "times": 1.26
+        },
+        {
+          "date": "2026-11-08",
+          "like": "same",
+          "times": 1.12
+        }
+      ],
+      "sure_days": 0.46
+    },
+    {
+      "series": [
+        "CAMK",
+        "GLOT",
+        "MKCC",
+        "SWHO"
+      ],
+      "clock": "wall",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.19,
+        1.19,
+        1.22,
+        1.12,
+        0.94,
+        0.84,
+        0.81,
+        0.82,
+        0.91,
+        1.0,
+        1.16,
+        1.14
+      ],
+      "sure_months": 0.34,
+      "days": [
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 1.32
+        },
+        {
+          "date": "2026-11-07",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-11-08",
+          "like": "same",
+          "times": 1.16
+        }
+      ],
+      "sure_days": 0.44
+    },
+    {
+      "series": [
+        "BRIW",
+        "EB",
+        "NPT3",
+        "PMTH"
+      ],
+      "clock": "wall",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.13,
+        1.16,
+        1.2,
+        1.13,
+        0.98,
+        0.89,
+        0.84,
+        0.84,
+        0.94,
+        0.99,
+        1.09,
+        1.08
+      ],
+      "sure_months": 0.28,
+      "days": [
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 1.24
+        },
+        {
+          "date": "2026-11-07",
+          "like": "same",
+          "times": 1.17
+        }
+      ],
+      "sure_days": 0.38
+    },
+    {
+      "series": [
+        "ABD9"
+      ],
+      "clock": "wall",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.16,
+        1.13,
+        1.11,
+        1.06,
+        0.96,
+        0.87,
+        0.83,
+        0.85,
+        0.95,
+        1.02,
+        1.12,
+        1.14
+      ],
+      "sure_months": 0.28,
+      "days": [
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 1.24
+        },
+        {
+          "date": "2026-11-07",
+          "like": "same",
+          "times": 1.13
+        }
+      ],
+      "sure_days": 0.35
+    },
+    {
+      "series": [
+        "HM",
+        "LN",
+        "YW"
+      ],
+      "clock": "none",
+      "tz": "Europe/London",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.01,
+        1.08,
+        1.21,
+        1.19,
+        1.07,
+        0.98,
+        0.91,
+        0.9,
+        0.96,
+        0.94,
+        0.93,
+        0.95
+      ],
+      "sure_months": 0.21,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "ndbc": [
+    {
+      "series": [
+        "41004"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.5,
+        1.5,
+        1.4,
+        1.3,
+        1.1,
+        1.0,
+        1.0,
+        1.1,
+        1.4,
+        1.5,
+        1.4,
+        1.5
+      ],
+      "sure_months": 0.43,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "41010"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.9,
+        1.9,
+        1.8,
+        1.6,
+        1.4,
+        1.2,
+        1.2,
+        1.4,
+        1.8,
+        2.0,
+        2.0,
+        1.9
+      ],
+      "sure_months": 0.5,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "41041"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        2.5,
+        2.4,
+        2.3,
+        2.0,
+        1.9,
+        2.0,
+        2.1,
+        1.9,
+        1.8,
+        1.9,
+        2.1,
+        2.4
+      ],
+      "sure_months": 0.6,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "41047"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        2.5,
+        2.4,
+        2.3,
+        2.0,
+        1.7,
+        1.5,
+        1.5,
+        1.6,
+        2.0,
+        2.3,
+        2.4,
+        2.5
+      ],
+      "sure_months": 0.56,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "42001"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.7,
+        1.6,
+        1.5,
+        1.4,
+        1.2,
+        1.0,
+        0.9,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.7
+      ],
+      "sure_months": 0.5,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "42035"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.1,
+        1.1,
+        1.2,
+        1.2,
+        1.1,
+        0.9,
+        0.8,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.1
+      ],
+      "sure_months": 0.38,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "42056"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.7,
+        1.6,
+        1.5,
+        1.4,
+        1.3,
+        1.4,
+        1.5,
+        1.3,
+        1.2,
+        1.4,
+        1.6,
+        1.7
+      ],
+      "sure_months": 0.43,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "44007"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.5,
+        1.4,
+        1.4,
+        1.2,
+        1.0,
+        0.9,
+        0.8,
+        0.9,
+        1.1,
+        1.3,
+        1.4,
+        1.5
+      ],
+      "sure_months": 0.49,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "44011"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        3.1,
+        3.0,
+        2.8,
+        2.2,
+        1.8,
+        1.5,
+        1.4,
+        1.5,
+        1.9,
+        2.3,
+        2.7,
+        3.0
+      ],
+      "sure_months": 0.66,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "44020"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.83,
+        0.8,
+        0.79,
+        0.66,
+        0.57,
+        0.5,
+        0.48,
+        0.5,
+        0.6,
+        0.69,
+        0.76,
+        0.82
+      ],
+      "sure_months": 0.41,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46005"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        4.0,
+        3.7,
+        3.4,
+        2.9,
+        2.4,
+        2.0,
+        1.8,
+        1.9,
+        2.4,
+        3.1,
+        3.7,
+        4.0
+      ],
+      "sure_months": 0.73,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46014"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        3.0,
+        2.9,
+        2.7,
+        2.5,
+        2.3,
+        2.2,
+        2.0,
+        1.9,
+        2.0,
+        2.3,
+        2.7,
+        3.0
+      ],
+      "sure_months": 0.63,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46028",
+        "46042"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        2.8,
+        2.7,
+        2.5,
+        2.3,
+        2.1,
+        2.0,
+        1.8,
+        1.7,
+        1.8,
+        2.1,
+        2.5,
+        2.8
+      ],
+      "sure_months": 0.64,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46025"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.3,
+        1.3,
+        1.2,
+        1.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.1,
+        1.3
+      ],
+      "sure_months": 0.38,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46069"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        2.2,
+        2.2,
+        2.0,
+        1.9,
+        1.8,
+        1.7,
+        1.5,
+        1.4,
+        1.5,
+        1.7,
+        2.0,
+        2.2
+      ],
+      "sure_months": 0.56,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46060"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.2,
+        1.1,
+        1.0,
+        0.8,
+        0.6,
+        0.5,
+        0.5,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.2
+      ],
+      "sure_months": 0.45,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46073"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        3.6,
+        3.4,
+        3.2,
+        2.7,
+        2.1,
+        1.7,
+        1.5,
+        1.7,
+        2.4,
+        3.1,
+        3.5,
+        3.7
+      ],
+      "sure_months": 0.66,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46077"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.8,
+        1.7,
+        1.5,
+        1.2,
+        0.9,
+        0.8,
+        0.7,
+        0.9,
+        1.2,
+        1.5,
+        1.8,
+        1.9
+      ],
+      "sure_months": 0.48,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46083"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        3.7,
+        3.4,
+        3.1,
+        2.5,
+        2.0,
+        1.7,
+        1.5,
+        1.7,
+        2.4,
+        3.1,
+        3.6,
+        3.8
+      ],
+      "sure_months": 0.69,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "46088"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.75,
+        0.68,
+        0.63,
+        0.58,
+        0.56,
+        0.53,
+        0.52,
+        0.51,
+        0.53,
+        0.61,
+        0.7,
+        0.76
+      ],
+      "sure_months": 0.35,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "51002"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        2.4,
+        2.3,
+        2.3,
+        2.2,
+        2.1,
+        2.2,
+        2.3,
+        2.2,
+        2.0,
+        2.1,
+        2.2,
+        2.4
+      ],
+      "sure_months": 0.39,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "51101"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        3.5,
+        3.4,
+        3.0,
+        2.6,
+        2.2,
+        2.0,
+        2.0,
+        2.0,
+        2.1,
+        2.5,
+        3.0,
+        3.4
+      ],
+      "sure_months": 0.7,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "ieso": [
+    {
+      "series": [
+        "Toronto"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.05,
+        1.04,
+        0.98,
+        0.9,
+        0.91,
+        1.04,
+        1.19,
+        1.16,
+        1.02,
+        0.91,
+        0.95,
+        1.01
+      ],
+      "sure_months": 0.76,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.98
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.97
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.94
+        }
+      ],
+      "sure_days": 0.85
+    },
+    {
+      "series": [
+        "West"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.09,
+        1.07,
+        1.01,
+        0.94,
+        0.94,
+        1.03,
+        1.13,
+        1.11,
+        1.01,
+        0.96,
+        1.02,
+        1.08
+      ],
+      "sure_months": 0.61,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.97
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.96
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.94
+        }
+      ],
+      "sure_days": 0.72
+    },
+    {
+      "series": [
+        "Southwest"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.04,
+        1.03,
+        0.99,
+        0.93,
+        0.95,
+        1.06,
+        1.16,
+        1.14,
+        1.03,
+        0.94,
+        0.97,
+        1.02
+      ],
+      "sure_months": 0.7,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.87
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-27",
+          "like": "Sun",
+          "times": 0.93
+        }
+      ],
+      "sure_days": 0.79
+    },
+    {
+      "series": [
+        "Niagara"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.04,
+        1.03,
+        1.0,
+        0.95,
+        0.96,
+        1.04,
+        1.12,
+        1.11,
+        1.01,
+        0.95,
+        0.98,
+        1.02
+      ],
+      "sure_months": 0.62,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.97
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.94
+        }
+      ],
+      "sure_days": 0.74
+    },
+    {
+      "series": [
+        "Ottawa"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.15,
+        1.12,
+        1.02,
+        0.9,
+        0.87,
+        0.98,
+        1.1,
+        1.06,
+        0.93,
+        0.9,
+        0.99,
+        1.1
+      ],
+      "sure_months": 0.77,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.98
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.97
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.94
+        }
+      ],
+      "sure_days": 0.82
+    },
+    {
+      "series": [
+        "East",
+        "Essa"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.21,
+        1.17,
+        1.05,
+        0.92,
+        0.85,
+        0.92,
+        1.0,
+        0.98,
+        0.89,
+        0.92,
+        1.03,
+        1.15
+      ],
+      "sure_months": 0.79,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1.02
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 1
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.98
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 1
+        }
+      ],
+      "sure_days": 0.72
+    },
+    {
+      "series": [
+        "Bruce"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.14,
+        1.12,
+        1.05,
+        0.95,
+        0.9,
+        0.93,
+        0.99,
+        0.98,
+        0.91,
+        0.95,
+        1.03,
+        1.11
+      ],
+      "sure_months": 0.56,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 1
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.96
+        }
+      ],
+      "sure_days": 0.58
+    },
+    {
+      "series": [
+        "Northeast",
+        "Northwest"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.18,
+        1.15,
+        1.07,
+        0.97,
+        0.89,
+        0.86,
+        0.88,
+        0.87,
+        0.89,
+        0.96,
+        1.06,
+        1.14
+      ],
+      "sure_months": 0.72,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 1
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.97
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 1
+        }
+      ],
+      "sure_days": 0.62
+    }
+  ],
+  "bafu": [
+    {
+      "series": [
+        "2034",
+        "2437"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.53,
+        1.47,
+        1.38,
+        1.14,
+        0.96,
+        0.76,
+        0.52,
+        0.45,
+        0.55,
+        0.77,
+        1.08,
+        1.39
+      ],
+      "sure_months": 0.43,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2070",
+        "2487"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.82,
+        0.84,
+        1.03,
+        1.39,
+        1.53,
+        1.32,
+        1.11,
+        0.94,
+        0.81,
+        0.77,
+        0.83,
+        0.83
+      ],
+      "sure_months": 0.35,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2110"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.62,
+        0.59,
+        0.69,
+        0.92,
+        1.31,
+        1.64,
+        1.58,
+        1.39,
+        1.08,
+        0.88,
+        0.77,
+        0.68
+      ],
+      "sure_months": 0.69,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2132",
+        "2181"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.15,
+        1.14,
+        1.23,
+        1.19,
+        1.12,
+        1.1,
+        0.94,
+        0.8,
+        0.76,
+        0.84,
+        0.98,
+        1.11
+      ],
+      "sure_months": 0.32,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2156",
+        "2632",
+        "2650"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2262"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.13,
+        0.11,
+        0.12,
+        0.29,
+        1.05,
+        2.34,
+        2.83,
+        2.49,
+        1.35,
+        0.66,
+        0.32,
+        0.18
+      ],
+      "sure_months": 0.84,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2290"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.43,
+        1.47,
+        1.63,
+        1.43,
+        1.04,
+        0.75,
+        0.48,
+        0.41,
+        0.5,
+        0.74,
+        1.08,
+        1.36
+      ],
+      "sure_months": 0.49,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2321"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.69,
+        0.68,
+        0.91,
+        1.31,
+        1.47,
+        1.06,
+        0.76,
+        0.83,
+        1.12,
+        1.35,
+        1.36,
+        0.87
+      ],
+      "sure_months": 0.38,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2355"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.29,
+        0.26,
+        0.31,
+        0.73,
+        2.01,
+        2.48,
+        1.76,
+        1.38,
+        1.03,
+        0.76,
+        0.51,
+        0.36
+      ],
+      "sure_months": 0.78,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2416"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.24,
+        1.2,
+        1.17,
+        1.09,
+        1.01,
+        0.96,
+        0.83,
+        0.76,
+        0.77,
+        0.85,
+        0.98,
+        1.14
+      ],
+      "sure_months": 0.41,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2471",
+        "2500"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.17,
+        1.15,
+        1.14,
+        1.07,
+        1.03,
+        0.99,
+        0.88,
+        0.79,
+        0.81,
+        0.88,
+        0.99,
+        1.1
+      ],
+      "sure_months": 0.33,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2613"
+      ],
+      "clock": "none",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.8,
+        0.82,
+        0.87,
+        0.98,
+        1.24,
+        1.46,
+        1.38,
+        1.17,
+        0.96,
+        0.83,
+        0.78,
+        0.81
+      ],
+      "sure_months": 0.56,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "opw": [
+    {
+      "series": [
+        "40060"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": true,
+      "sun": null,
+      "scale": "add",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "30061"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": true,
+      "sun": null,
+      "scale": "add",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "20020"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": true,
+      "sun": null,
+      "scale": "add",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "09369",
+        "23044"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.33,
+        0.32,
+        0.3,
+        0.27,
+        0.25,
+        0.24,
+        0.23,
+        0.24,
+        0.25,
+        0.28,
+        0.31,
+        0.33
+      ],
+      "sure_months": 0.18,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "13072"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "01041",
+        "34005",
+        "34121",
+        "36018"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.86,
+        0.81,
+        0.71,
+        0.6,
+        0.51,
+        0.47,
+        0.45,
+        0.5,
+        0.57,
+        0.68,
+        0.78,
+        0.85
+      ],
+      "sure_months": 0.34,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "07006",
+        "14125",
+        "16005",
+        "16156"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.67,
+        0.65,
+        0.59,
+        0.5,
+        0.43,
+        0.39,
+        0.37,
+        0.38,
+        0.41,
+        0.48,
+        0.57,
+        0.64
+      ],
+      "sure_months": 0.32,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "18106",
+        "19057",
+        "19114",
+        "24011"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.99,
+        0.91,
+        0.78,
+        0.64,
+        0.53,
+        0.47,
+        0.45,
+        0.49,
+        0.54,
+        0.68,
+        0.84,
+        0.96
+      ],
+      "sure_months": 0.33,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "25014",
+        "25308",
+        "26022",
+        "26351",
+        "27003",
+        "29009"
+      ],
+      "clock": "none",
+      "tz": "Europe/Dublin",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.12,
+        1.1,
+        0.98,
+        0.81,
+        0.67,
+        0.57,
+        0.53,
+        0.55,
+        0.61,
+        0.73,
+        0.9,
+        1.05
+      ],
+      "sure_months": 0.36,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "norway": [
+    {
+      "series": [
+        "09194V804833",
+        "16849V805748",
+        "20697V805009",
+        "34134V121790"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        94.0,
+        97.0,
+        100.0,
+        100.0,
+        103.0,
+        104.0,
+        87.0,
+        100.0,
+        105.0,
+        103.0,
+        101.0,
+        100.0
+      ],
+      "sure_months": 0.65,
+      "days": [
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-08",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.56
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.9
+    },
+    {
+      "series": [
+        "05332V2822707",
+        "29329V971502",
+        "39282V444350",
+        "54588V625325",
+        "63940V1201937"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        93.0,
+        96.0,
+        100.0,
+        100.0,
+        102.0,
+        105.0,
+        86.0,
+        101.0,
+        106.0,
+        104.0,
+        102.0,
+        99.0
+      ],
+      "sure_months": 0.67,
+      "days": [
+        {
+          "date": "2026-10-01",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-02",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.59
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.51
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.9
+    },
+    {
+      "series": [
+        "88184V2303031"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        93.0,
+        96.0,
+        100.0,
+        100.0,
+        103.0,
+        105.0,
+        83.0,
+        102.0,
+        106.0,
+        104.0,
+        102.0,
+        99.0
+      ],
+      "sure_months": 0.62,
+      "days": [
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-08",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.58
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.5
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.86
+    },
+    {
+      "series": [
+        "59306V121493",
+        "96409V1175856",
+        "99999V444329"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        91.0,
+        95.0,
+        99.0,
+        101.0,
+        104.0,
+        108.0,
+        101.0,
+        105.0,
+        105.0,
+        102.0,
+        98.0,
+        97.0
+      ],
+      "sure_months": 0.51,
+      "days": [
+        {
+          "date": "2026-10-01",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-02",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.72
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.64
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.76
+    },
+    {
+      "series": [
+        "68392V2574613"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        93.0,
+        96.0,
+        99.0,
+        100.0,
+        103.0,
+        105.0,
+        93.0,
+        101.0,
+        104.0,
+        103.0,
+        102.0,
+        103.0
+      ],
+      "sure_months": 0.6,
+      "days": [
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-08",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "like": "same",
+          "times": 1.13
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.2
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.56
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.73
+    },
+    {
+      "series": [
+        "00000V1702725"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        89.0,
+        94.0,
+        98.0,
+        100.0,
+        103.0,
+        104.0,
+        97.0,
+        102.0,
+        101.0,
+        102.0,
+        104.0,
+        107.0
+      ],
+      "sure_months": 0.52,
+      "days": [
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 1.13
+        },
+        {
+          "date": "2026-12-05",
+          "like": "same",
+          "times": 1.12
+        },
+        {
+          "date": "2026-12-06",
+          "like": "same",
+          "times": 1.38
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.49
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.6
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 1.15
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 1.19
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.15
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.52
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.48
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.62
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.85
+        }
+      ],
+      "sure_days": 0.68
+    },
+    {
+      "series": [
+        "49611V249530",
+        "83138V2179870"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        86.0,
+        91.0,
+        97.0,
+        100.0,
+        106.0,
+        113.0,
+        118.0,
+        110.0,
+        105.0,
+        101.0,
+        94.0,
+        92.0
+      ],
+      "sure_months": 0.57,
+      "days": [
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-08",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.61
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.83
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.09
+        }
+      ],
+      "sure_days": 0.73
+    },
+    {
+      "series": [
+        "44161V2411262",
+        "73168V705238",
+        "92375V704717"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        76.0,
+        84.0,
+        93.0,
+        100.0,
+        107.0,
+        121.0,
+        151.0,
+        123.0,
+        105.0,
+        97.0,
+        81.0,
+        86.0
+      ],
+      "sure_months": 0.68,
+      "days": [
+        {
+          "date": "2026-10-04",
+          "like": "same",
+          "times": 1.17
+        },
+        {
+          "date": "2026-10-11",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 1.12
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.24
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.19
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 1.12
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.23
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.48
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.81
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.21
+        }
+      ],
+      "sure_days": 0.73
+    },
+    {
+      "series": [
+        "24919V1060630",
+        "12644V1060112"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        61.0,
+        77.0,
+        95.0,
+        97.0,
+        101.0,
+        126.0,
+        181.0,
+        142.0,
+        109.0,
+        90.0,
+        61.0,
+        74.0
+      ],
+      "sure_months": 0.66,
+      "days": [
+        {
+          "date": "2026-10-02",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-10-04",
+          "like": "same",
+          "times": 1.32
+        },
+        {
+          "date": "2026-10-11",
+          "like": "same",
+          "times": 1.19
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 1.12
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.35
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.29
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 1.23
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.38
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.62
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.44
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 1.07
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.36
+        }
+      ],
+      "sure_days": 0.66
+    },
+    {
+      "series": [
+        "02152V319799",
+        "77722V249572"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Oslo",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        79.0,
+        89.0,
+        96.0,
+        102.0,
+        109.0,
+        121.0,
+        153.0,
+        127.0,
+        105.0,
+        95.0,
+        76.0,
+        80.0
+      ],
+      "sure_months": 0.61,
+      "days": [
+        {
+          "date": "2026-10-04",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-10-11",
+          "like": "same",
+          "times": 1.25
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 1.12
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.24
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.19
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 1.12
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.23
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.58
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.21
+        }
+      ],
+      "sure_days": 0.64
+    }
+  ],
+  "brussels": [
+    {
+      "series": [
+        "CB1101",
+        "CB1142",
+        "CEK18",
+        "CEK31",
+        "CEV011"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        59.0,
+        67.0,
+        83.0,
+        99.0,
+        114.0,
+        123.0,
+        88.0,
+        90.0,
+        126.0,
+        110.0,
+        88.0,
+        72.0
+      ],
+      "sure_months": 0.79,
+      "days": [
+        {
+          "date": "2026-10-19",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-20",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-21",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-22",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-23",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-26",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-27",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-28",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-29",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-30",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-02",
+          "like": "same",
+          "times": 0.73
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-04",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-06",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1.12
+        },
+        {
+          "date": "2026-12-14",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-15",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-16",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-17",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.63
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.63
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.63
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.69
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.52
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.7
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.75
+        }
+      ],
+      "sure_days": 0.87
+    },
+    {
+      "series": [
+        "CB1599",
+        "CB1699",
+        "CEE016",
+        "CEK049"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        52.0,
+        63.0,
+        84.0,
+        101.0,
+        119.0,
+        108.0,
+        67.0,
+        70.0,
+        122.0,
+        115.0,
+        91.0,
+        66.0
+      ],
+      "sure_months": 0.76,
+      "days": [
+        {
+          "date": "2026-10-19",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-20",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-21",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-22",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-23",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-26",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-27",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-28",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-29",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-30",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-02",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-04",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-06",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 0.99
+        },
+        {
+          "date": "2026-12-14",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-15",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-16",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-17",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.54
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.54
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.54
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.67
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.49
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.61
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.66
+        }
+      ],
+      "sure_days": 0.84
+    },
+    {
+      "series": [
+        "CB2105",
+        "CJE181",
+        "CJM90",
+        "CLW239",
+        "COM205",
+        "CVT387"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        59.0,
+        67.0,
+        84.0,
+        102.0,
+        116.0,
+        123.0,
+        94.0,
+        96.0,
+        125.0,
+        109.0,
+        87.0,
+        71.0
+      ],
+      "sure_months": 0.77,
+      "days": [
+        {
+          "date": "2026-10-19",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-20",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-21",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-22",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-23",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-26",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-27",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-28",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-29",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-30",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-02",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-11-04",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-11-06",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 0.99
+        },
+        {
+          "date": "2026-12-14",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-15",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-16",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-17",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.69
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.69
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.69
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.82
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.62
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.82
+        }
+      ],
+      "sure_days": 0.86
+    },
+    {
+      "series": [
+        "CAT17",
+        "CB02411"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        42.0,
+        51.0,
+        73.0,
+        99.0,
+        121.0,
+        137.0,
+        129.0,
+        127.0,
+        124.0,
+        98.0,
+        71.0,
+        52.0
+      ],
+      "sure_months": 0.73,
+      "days": [
+        {
+          "date": "2026-10-19",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-20",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-26",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-27",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-28",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-29",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-30",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-02",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-04",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-05",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-06",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1.05
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.77
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.64
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.83
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.91
+        }
+      ],
+      "sure_days": 0.71
+    }
+  ],
+  "seattle": [
+    {
+      "series": "all",
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        100.0,
+        98.0,
+        98.0,
+        98.0,
+        100.0,
+        103.0,
+        108.0,
+        105.0,
+        102.0,
+        100.0,
+        99.0,
+        101.0
+      ],
+      "sure_months": 0.34,
+      "days": [
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 1.15
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.07
+        },
+        {
+          "date": "2026-10-31",
+          "like": "same",
+          "times": 1.07
+        }
+      ],
+      "sure_days": 0.42
+    }
+  ],
+  "sf": [
+    {
+      "series": [
+        "3",
+        "5",
+        "6",
+        "9",
+        "10"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        98.0,
+        99.0,
+        101.0,
+        101.0,
+        102.0,
+        103.0,
+        103.0,
+        104.0,
+        103.0,
+        102.0,
+        99.0,
+        96.0
+      ],
+      "sure_months": 0.36,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "Sun",
+          "times": 1.06
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.69
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 0.96
+        },
+        {
+          "date": "2026-11-30",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.71
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.61
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.92
+        }
+      ],
+      "sure_days": 0.77
+    },
+    {
+      "series": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "8",
+        "11"
+      ],
+      "clock": "none",
+      "tz": "America/Los_Angeles",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": null,
+      "sure_months": 0,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "Sun",
+          "times": 1.12
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.74
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.02
+        },
+        {
+          "date": "2026-11-30",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.71
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.69
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.92
+        }
+      ],
+      "sure_days": 0.73
+    }
+  ],
+  "zurich": [
+    {
+      "series": [
+        "329_1",
+        "329_2",
+        "329_3"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        84.0,
+        89.0,
+        97.0,
+        102.0,
+        104.0,
+        106.0,
+        105.0,
+        104.0,
+        102.0,
+        100.0,
+        102.0,
+        110.0
+      ],
+      "sure_months": 0.61,
+      "days": [
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-08",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-14",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-15",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-16",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-19",
+          "like": "same",
+          "times": 1.23
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 1.32
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 1.18
+        },
+        {
+          "date": "2026-11-29",
+          "like": "Sat",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-05",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "like": "Sat",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.17
+        },
+        {
+          "date": "2026-12-14",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-15",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-16",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-17",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-12-20",
+          "like": "Sat",
+          "times": 0.84
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 1.23
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.25
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.73
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.64
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.1
+        }
+      ],
+      "sure_days": 0.8
+    },
+    {
+      "series": [
+        "330_1",
+        "330_2",
+        "330_3"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        81.0,
+        86.0,
+        96.0,
+        104.0,
+        108.0,
+        112.0,
+        112.0,
+        109.0,
+        105.0,
+        99.0,
+        96.0,
+        101.0
+      ],
+      "sure_months": 0.57,
+      "days": [
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-08",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-14",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-15",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-16",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-19",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-11-29",
+          "like": "Sat",
+          "times": 0.71
+        },
+        {
+          "date": "2026-12-05",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "like": "Sat",
+          "times": 0.71
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.17
+        },
+        {
+          "date": "2026-12-14",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-15",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-16",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-17",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-12-20",
+          "like": "Sat",
+          "times": 0.77
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 1.15
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 1.17
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.19
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.64
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.07
+        }
+      ],
+      "sure_days": 0.7
+    },
+    {
+      "series": [
+        "331_1",
+        "331_2",
+        "331_3"
+      ],
+      "clock": "wall",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        89.0,
+        93.0,
+        98.0,
+        101.0,
+        103.0,
+        105.0,
+        102.0,
+        102.0,
+        103.0,
+        101.0,
+        103.0,
+        109.0
+      ],
+      "sure_months": 0.64,
+      "days": [
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-08",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-09",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-14",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-15",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-16",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-19",
+          "like": "same",
+          "times": 1.18
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 1.24
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-11-29",
+          "like": "Sat",
+          "times": 0.82
+        },
+        {
+          "date": "2026-12-05",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "like": "Sat",
+          "times": 0.82
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.17
+        },
+        {
+          "date": "2026-12-14",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-15",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-16",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-17",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-12-20",
+          "like": "Sat",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 1.18
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 1.2
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 1.22
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.75
+        },
+        {
+          "date": "2026-12-26",
+          "like": "Sun",
+          "times": 0.98
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.12
+        }
+      ],
+      "sure_days": 0.79
+    }
+  ],
+  "montreal": [
+    {
+      "series": [
+        "300014996",
+        "300020816",
+        "300028650",
+        "100012217",
+        "100003042"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        22.0,
+        24.0,
+        40.0,
+        75.0,
+        112.0,
+        133.0,
+        134.0,
+        131.0,
+        124.0,
+        94.0,
+        56.0,
+        30.0
+      ],
+      "sure_months": 0.83,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1.02
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.74
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.74
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.74
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.79
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.6
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.74
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.79
+        }
+      ],
+      "sure_days": 0.78
+    },
+    {
+      "series": [
+        "100001753",
+        "100011747",
+        "100047030",
+        "100052606",
+        "300061935"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        14.0,
+        16.0,
+        32.0,
+        71.0,
+        113.0,
+        134.0,
+        135.0,
+        132.0,
+        127.0,
+        92.0,
+        49.0,
+        21.0
+      ],
+      "sure_months": 0.83,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 0.97
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.67
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.67
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.67
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.72
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.52
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.73
+        }
+      ],
+      "sure_days": 0.82
+    },
+    {
+      "series": [
+        "100052602",
+        "100060992"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        8.0,
+        10.0,
+        23.0,
+        61.0,
+        108.0,
+        136.0,
+        146.0,
+        140.0,
+        124.0,
+        84.0,
+        38.0,
+        13.0
+      ],
+      "sure_months": 0.76,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1.03
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.77
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.61
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.77
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.82
+        }
+      ],
+      "sure_days": 0.69
+    },
+    {
+      "series": [
+        "300041457"
+      ],
+      "clock": "wall",
+      "tz": "America/Toronto",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        9.0,
+        11.0,
+        24.0,
+        62.0,
+        108.0,
+        141.0,
+        159.0,
+        151.0,
+        121.0,
+        80.0,
+        36.0,
+        14.0
+      ],
+      "sure_months": 0.77,
+      "days": [
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.82
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.63
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.86
+        }
+      ],
+      "sure_days": 0.67
+    }
+  ],
+  "calgary": [
+    {
+      "series": [
+        "7",
+        "8",
+        "9"
+      ],
+      "clock": "none",
+      "tz": "America/Edmonton",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        96.0,
+        92.0,
+        104.0,
+        113.0,
+        114.0,
+        111.0,
+        111.0,
+        108.0,
+        102.0,
+        99.0,
+        91.0,
+        86.0
+      ],
+      "sure_months": 0.48,
+      "days": [
+        {
+          "date": "2026-07-01",
+          "like": "Sun",
+          "times": 0.95
+        },
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-07-10",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-07-11",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-07-12",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-08-03",
+          "like": "Sun",
+          "times": 1.06
+        },
+        {
+          "date": "2026-08-04",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-09-30",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1.03
+        },
+        {
+          "date": "2026-11-12",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.7
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.57
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.74
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.68
+    },
+    {
+      "series": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "clock": "none",
+      "tz": "America/Edmonton",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        95.0,
+        92.0,
+        104.0,
+        118.0,
+        119.0,
+        115.0,
+        109.0,
+        105.0,
+        100.0,
+        96.0,
+        88.0,
+        84.0
+      ],
+      "sure_months": 0.46,
+      "days": [
+        {
+          "date": "2026-07-01",
+          "like": "Sun",
+          "times": 0.95
+        },
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-08-03",
+          "like": "Sun",
+          "times": 1.06
+        },
+        {
+          "date": "2026-08-04",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-09-30",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1.03
+        },
+        {
+          "date": "2026-11-12",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.7
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.57
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.74
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.76
+    }
+  ],
+  "vancouver": [
+    {
+      "series": [
+        "Downtown",
+        "West End",
+        "Strathcona",
+        "Mount Pleasant",
+        "Fairview",
+        "Grandview-Woodland"
+      ],
+      "clock": "none",
+      "tz": "America/Vancouver",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        96.0,
+        96.0,
+        99.0,
+        101.0,
+        104.0,
+        107.0,
+        111.0,
+        110.0,
+        105.0,
+        101.0,
+        98.0,
+        94.0
+      ],
+      "sure_months": 0.49,
+      "days": [
+        {
+          "date": "2026-07-01",
+          "like": "Sun",
+          "times": 0.95
+        },
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-07-07",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-08-03",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-08-04",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-09-30",
+          "like": "Sun",
+          "times": 1.04
+        },
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-11-12",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.59
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.72
+    },
+    {
+      "series": [
+        "Arbutus Ridge",
+        "Dunbar-Southlands",
+        "Hastings-Sunrise",
+        "Kensington-Cedar Cottage",
+        "Kerrisdale",
+        "Killarney",
+        "Kitsilano",
+        "Marpole",
+        "Oakridge",
+        "Renfrew-Collingwood",
+        "Riley Park",
+        "Shaughnessy",
+        "South Cambie",
+        "Sunset",
+        "Victoria-Fraserview",
+        "West Point Grey"
+      ],
+      "clock": "none",
+      "tz": "America/Vancouver",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        97.0,
+        93.0,
+        96.0,
+        99.0,
+        104.0,
+        106.0,
+        108.0,
+        105.0,
+        101.0,
+        104.0,
+        106.0,
+        97.0
+      ],
+      "sure_months": 0.4,
+      "days": [
+        {
+          "date": "2026-07-01",
+          "like": "Sun",
+          "times": 0.95
+        },
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-08-03",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-08-04",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-09-30",
+          "like": "Sun",
+          "times": 1.04
+        },
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-11-12",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.59
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.78
+    }
+  ],
+  "edmonton": [
+    {
+      "series": [
+        "O-day'min",
+        "Métis",
+        "papastew"
+      ],
+      "clock": "none",
+      "tz": "America/Edmonton",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        99.0,
+        94.0,
+        102.0,
+        113.0,
+        116.0,
+        114.0,
+        112.0,
+        109.0,
+        103.0,
+        97.0,
+        90.0,
+        87.0
+      ],
+      "sure_months": 0.46,
+      "days": [
+        {
+          "date": "2026-07-01",
+          "like": "Sun",
+          "times": 0.95
+        },
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-08-03",
+          "like": "Sun",
+          "times": 1.03
+        },
+        {
+          "date": "2026-08-04",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-09-30",
+          "like": "same",
+          "times": 0.77
+        },
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-11-12",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.58
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.75
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.76
+    },
+    {
+      "series": [
+        "Anirniq",
+        "Dene",
+        "Ipiihkoohkanipiaohtsi",
+        "Karhiio",
+        "Nakota Isga",
+        "Sspomitapi",
+        "pihêsiwin",
+        "sipiwiyiniwak",
+        "tastawiyiniwak"
+      ],
+      "clock": "none",
+      "tz": "America/Edmonton",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        99.0,
+        94.0,
+        102.0,
+        116.0,
+        119.0,
+        115.0,
+        111.0,
+        106.0,
+        101.0,
+        95.0,
+        87.0,
+        85.0
+      ],
+      "sure_months": 0.43,
+      "days": [
+        {
+          "date": "2026-07-01",
+          "like": "Sun",
+          "times": 0.95
+        },
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-08-03",
+          "like": "Sun",
+          "times": 1.03
+        },
+        {
+          "date": "2026-08-04",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-09-30",
+          "like": "same",
+          "times": 0.77
+        },
+        {
+          "date": "2026-10-12",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-13",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-11-11",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-11-12",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.58
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.75
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.88
+        }
+      ],
+      "sure_days": 0.76
+    }
+  ],
+  "npm": [
+    {
+      "series": [
+        "chalk",
+        "commander",
+        "debug",
+        "glob",
+        "lodash",
+        "moment",
+        "semver",
+        "tslib",
+        "uuid",
+        "yargs"
+      ],
+      "clock": "none",
+      "tz": "Etc/UTC",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": null,
+      "sure_months": 0,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-09-07",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-01",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-02",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-26",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.69
+        },
+        {
+          "date": "2026-12-25",
+          "like": "same",
+          "times": 0.57
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.82
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.86
+        }
+      ],
+      "sure_days": 0.73
+    },
+    {
+      "series": [
+        "eslint",
+        "jest",
+        "prettier",
+        "rollup",
+        "typescript",
+        "webpack"
+      ],
+      "clock": "none",
+      "tz": "Etc/UTC",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": null,
+      "sure_months": 0,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-09-07",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-10-01",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-02",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-26",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.62
+        },
+        {
+          "date": "2026-12-25",
+          "like": "same",
+          "times": 0.48
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.77
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.81
+        }
+      ],
+      "sure_days": 0.81
+    },
+    {
+      "series": [
+        "axios",
+        "dotenv",
+        "express",
+        "next",
+        "react",
+        "react-dom",
+        "vite",
+        "vue"
+      ],
+      "clock": "none",
+      "tz": "Etc/UTC",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": null,
+      "sure_months": 0,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-09-07",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-10-01",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-02",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-05",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-06",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-07",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-26",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-12-18",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-25",
+          "like": "same",
+          "times": 0.54
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.82
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.85
+        }
+      ],
+      "sure_days": 0.75
+    }
+  ],
+  "geonet": [
+    {
+      "series": "all",
+      "clock": "none",
+      "tz": "Pacific/Auckland",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "bfs": [
+    {
+      "series": "all",
+      "clock": "none",
+      "tz": "Europe/Berlin",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": null,
+      "sure_months": 0,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "gfz": [
+    {
+      "series": [
+        "Ap",
+        "ap30",
+        "ap60"
+      ],
+      "clock": "none",
+      "tz": "Etc/UTC",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        89.0,
+        97.0,
+        115.0,
+        111.0,
+        98.0,
+        88.0,
+        90.0,
+        99.0,
+        115.0,
+        112.0,
+        95.0,
+        86.0
+      ],
+      "sure_months": 0.27,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Kp",
+        "Hp30",
+        "Hp60"
+      ],
+      "clock": "none",
+      "tz": "Etc/UTC",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        95.0,
+        99.0,
+        107.0,
+        105.0,
+        99.0,
+        94.0,
+        95.0,
+        100.0,
+        107.0,
+        105.0,
+        98.0,
+        93.0
+      ],
+      "sure_months": 0.27,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Cp",
+        "C9"
+      ],
+      "clock": "none",
+      "tz": "Etc/UTC",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        93.0,
+        98.0,
+        109.0,
+        107.0,
+        99.0,
+        92.0,
+        93.0,
+        100.0,
+        109.0,
+        107.0,
+        97.0,
+        91.0
+      ],
+      "sure_months": 0.23,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "mta": [
+    {
+      "series": [
+        "Subway"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        94.0,
+        96.0,
+        100.0,
+        102.0,
+        104.0,
+        104.0,
+        94.0,
+        92.0,
+        103.0,
+        107.0,
+        104.0,
+        103.0
+      ],
+      "sure_months": 0.79,
+      "days": [
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-07-03",
+          "like": "Sat",
+          "times": 1.09
+        },
+        {
+          "date": "2026-07-04",
+          "like": "Sun",
+          "times": 1.02
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-09-04",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-09-05",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-09-06",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 0.91
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-09-09",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.82
+        },
+        {
+          "date": "2026-10-31",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 1.24
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.71
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.05
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-11-29",
+          "like": "same",
+          "times": 0.94
+        },
+        {
+          "date": "2026-12-05",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-06",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.83
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.89
+        }
+      ],
+      "sure_days": 0.92
+    },
+    {
+      "series": [
+        "Bus"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        96.0,
+        98.0,
+        102.0,
+        102.0,
+        105.0,
+        104.0,
+        89.0,
+        90.0,
+        104.0,
+        107.0,
+        105.0,
+        102.0
+      ],
+      "sure_months": 0.82,
+      "days": [
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-07-03",
+          "like": "Sat",
+          "times": 1.07
+        },
+        {
+          "date": "2026-07-04",
+          "like": "Sun",
+          "times": 0.89
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-09-04",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-09-05",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-09-06",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-09-09",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.73
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.1
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-29",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.99
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.83
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.87
+        }
+      ],
+      "sure_days": 0.91
+    },
+    {
+      "series": [
+        "SIR"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        97.0,
+        99.0,
+        102.0,
+        102.0,
+        104.0,
+        103.0,
+        86.0,
+        87.0,
+        104.0,
+        108.0,
+        105.0,
+        100.0
+      ],
+      "sure_months": 0.81,
+      "days": [
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-07-03",
+          "like": "Sat",
+          "times": 1
+        },
+        {
+          "date": "2026-07-04",
+          "like": "Sun",
+          "times": 0.82
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-09-04",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 0.91
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 0.82
+        },
+        {
+          "date": "2026-09-09",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.73
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.65
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.69
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.77
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.66
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.15
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-11-29",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.78
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.99
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.61
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.79
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.83
+        }
+      ],
+      "sure_days": 0.82
+    },
+    {
+      "series": [
+        "LIRR"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        89.0,
+        91.0,
+        97.0,
+        100.0,
+        104.0,
+        108.0,
+        107.0,
+        104.0,
+        104.0,
+        104.0,
+        100.0,
+        103.0
+      ],
+      "sure_months": 0.7,
+      "days": [
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-07-03",
+          "like": "Sat",
+          "times": 1.18
+        },
+        {
+          "date": "2026-07-04",
+          "like": "Sun",
+          "times": 1.11
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-09-04",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1.05
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 1.23
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.84
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.79
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.11
+        },
+        {
+          "date": "2026-11-29",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-12-05",
+          "like": "same",
+          "times": 1.17
+        },
+        {
+          "date": "2026-12-06",
+          "like": "same",
+          "times": 1.18
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.22
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.18
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.2
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.83
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.74
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.89
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.66
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.07
+        }
+      ],
+      "sure_days": 0.87
+    },
+    {
+      "series": [
+        "MNR"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        92.0,
+        94.0,
+        99.0,
+        101.0,
+        104.0,
+        106.0,
+        97.0,
+        94.0,
+        105.0,
+        107.0,
+        102.0,
+        104.0
+      ],
+      "sure_months": 0.73,
+      "days": [
+        {
+          "date": "2026-07-02",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-07-03",
+          "like": "Sat",
+          "times": 1.12
+        },
+        {
+          "date": "2026-07-04",
+          "like": "Sun",
+          "times": 0.99
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-09-04",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 0.96
+        },
+        {
+          "date": "2026-09-08",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.79
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 1.28
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.81
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.88
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.09
+        },
+        {
+          "date": "2026-11-29",
+          "like": "same",
+          "times": 1.11
+        },
+        {
+          "date": "2026-12-05",
+          "like": "same",
+          "times": 1.2
+        },
+        {
+          "date": "2026-12-06",
+          "like": "same",
+          "times": 1.22
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.24
+        },
+        {
+          "date": "2026-12-13",
+          "like": "same",
+          "times": 1.25
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-12-20",
+          "like": "same",
+          "times": 1.22
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.83
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.71
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.85
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.63
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 1.07
+        }
+      ],
+      "sure_days": 0.87
+    },
+    {
+      "series": [
+        "AAR"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        94.0,
+        96.0,
+        101.0,
+        102.0,
+        104.0,
+        104.0,
+        98.0,
+        97.0,
+        103.0,
+        105.0,
+        102.0,
+        100.0
+      ],
+      "sure_months": 0.57,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "Sun",
+          "times": 1.1
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 0.94
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.8
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.82
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.76
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.16
+        },
+        {
+          "date": "2026-11-28",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-29",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.69
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.71
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.79
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.85
+        }
+      ],
+      "sure_days": 0.82
+    },
+    {
+      "series": [
+        "BT"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        91.0,
+        93.0,
+        98.0,
+        101.0,
+        104.0,
+        106.0,
+        106.0,
+        105.0,
+        104.0,
+        104.0,
+        101.0,
+        100.0
+      ],
+      "sure_months": 0.76,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.07
+        },
+        {
+          "date": "2026-09-04",
+          "like": "same",
+          "times": 1.06
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-27",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-11-29",
+          "like": "same",
+          "times": 1.08
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.79
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.93
+        }
+      ],
+      "sure_days": 0.78
+    },
+    {
+      "series": [
+        "CBD Entries",
+        "CRZ Entries"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        94.0,
+        96.0,
+        99.0,
+        101.0,
+        103.0,
+        104.0,
+        98.0,
+        96.0,
+        104.0,
+        105.0,
+        102.0,
+        103.0
+      ],
+      "sure_months": 0.69,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "Sat",
+          "times": 1.03
+        },
+        {
+          "date": "2026-07-04",
+          "like": "Sun",
+          "times": 0.88
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-07-06",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-09-04",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 0.92
+        },
+        {
+          "date": "2026-09-21",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-11-03",
+          "like": "same",
+          "times": 0.93
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.9
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.74
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.04
+        },
+        {
+          "date": "2026-12-12",
+          "like": "same",
+          "times": 1.07
+        },
+        {
+          "date": "2026-12-19",
+          "like": "same",
+          "times": 1.07
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-24",
+          "like": "Sat",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.75
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-12-27",
+          "like": "same",
+          "times": 0.93
+        }
+      ],
+      "sure_days": 0.81
+    }
+  ],
+  "swiss_temperature": [
+    {
+      "series": [
+        "ABO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -2.7,
+        -2.5,
+        0.9,
+        4.5,
+        8.7,
+        12.3,
+        14.3,
+        14.0,
+        10.3,
+        6.8,
+        1.8,
+        -1.6
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "ARO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -4.6,
+        -4.6,
+        -1.3,
+        2.0,
+        6.5,
+        10.0,
+        12.1,
+        11.9,
+        8.3,
+        4.9,
+        -0.4,
+        -3.5
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "BIA"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.8,
+        3.7,
+        7.9,
+        11.6,
+        15.6,
+        19.4,
+        21.6,
+        21.0,
+        16.7,
+        12.0,
+        6.5,
+        2.5
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "BOL"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -1.2,
+        -0.1,
+        3.5,
+        7.2,
+        11.4,
+        14.9,
+        16.8,
+        16.3,
+        12.6,
+        8.5,
+        3.2,
+        -0.4
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "CDM"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -3.3,
+        -3.2,
+        0.1,
+        3.5,
+        7.9,
+        11.6,
+        13.6,
+        13.3,
+        9.6,
+        6.1,
+        1.0,
+        -2.3
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "CHU"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.0,
+        2.6,
+        6.9,
+        10.8,
+        14.7,
+        18.2,
+        20.1,
+        19.5,
+        15.4,
+        11.1,
+        5.6,
+        1.8
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "CRM"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.3,
+        2.5,
+        6.5,
+        10.0,
+        14.2,
+        17.9,
+        20.0,
+        19.5,
+        15.4,
+        11.0,
+        5.7,
+        2.3
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "EGH"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -9.1,
+        -9.4,
+        -7.2,
+        -4.0,
+        0.4,
+        4.3,
+        6.7,
+        6.6,
+        3.1,
+        -0.2,
+        -4.8,
+        -7.9
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "FAH"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.5,
+        1.6,
+        5.2,
+        8.9,
+        13.1,
+        16.5,
+        18.5,
+        18.1,
+        14.1,
+        9.9,
+        4.8,
+        1.6
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "GIH"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.0,
+        2.2,
+        6.0,
+        9.9,
+        14.1,
+        17.6,
+        19.4,
+        18.9,
+        14.9,
+        10.6,
+        5.3,
+        1.9
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "GRE"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.0,
+        2.2,
+        6.3,
+        10.1,
+        14.3,
+        17.9,
+        19.9,
+        19.3,
+        15.1,
+        10.5,
+        5.1,
+        1.9
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "HAI"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -0.5,
+        0.4,
+        4.0,
+        7.9,
+        12.2,
+        15.8,
+        17.8,
+        17.5,
+        13.4,
+        9.2,
+        3.8,
+        0.5
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "KOP"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.1,
+        1.3,
+        5.3,
+        9.2,
+        13.5,
+        17.0,
+        19.0,
+        18.3,
+        14.1,
+        9.6,
+        4.4,
+        1.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "LUZ"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.3,
+        2.4,
+        6.4,
+        10.2,
+        14.3,
+        17.9,
+        19.8,
+        19.3,
+        15.4,
+        11.0,
+        5.7,
+        2.4
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "MOA"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.7,
+        1.7,
+        5.7,
+        9.6,
+        13.8,
+        17.3,
+        19.4,
+        18.8,
+        14.9,
+        10.3,
+        5.0,
+        1.6
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "MVE"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -1.9,
+        -1.7,
+        1.7,
+        5.2,
+        9.5,
+        13.3,
+        15.6,
+        15.3,
+        11.5,
+        7.8,
+        2.1,
+        -1.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "PAY"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.6,
+        1.7,
+        5.8,
+        9.6,
+        13.9,
+        17.5,
+        19.6,
+        19.0,
+        14.8,
+        10.2,
+        4.9,
+        1.6
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "PSI"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        1.1,
+        2.3,
+        6.4,
+        10.2,
+        14.5,
+        18.0,
+        19.9,
+        19.3,
+        15.2,
+        10.5,
+        5.4,
+        2.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "RUE"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.6,
+        1.6,
+        5.3,
+        9.1,
+        13.3,
+        16.8,
+        18.8,
+        18.4,
+        14.4,
+        10.2,
+        4.8,
+        1.7
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "SCU"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -4.1,
+        -2.5,
+        1.8,
+        5.9,
+        10.2,
+        13.8,
+        15.8,
+        15.1,
+        11.2,
+        6.7,
+        0.9,
+        -3.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "SPF"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -0.8,
+        0.3,
+        4.1,
+        7.9,
+        12.1,
+        15.5,
+        17.3,
+        16.9,
+        13.0,
+        8.9,
+        3.6,
+        0.1
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "THU"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        0.9,
+        2.0,
+        6.0,
+        9.6,
+        13.7,
+        17.2,
+        19.1,
+        18.5,
+        14.8,
+        10.4,
+        5.1,
+        1.8
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "VIO"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -0.9,
+        0.7,
+        4.4,
+        8.2,
+        12.6,
+        16.2,
+        18.2,
+        17.6,
+        13.3,
+        8.9,
+        3.5,
+        -0.3
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "ZER"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Zurich",
+      "tide": false,
+      "sun": null,
+      "scale": "add",
+      "months": [
+        -3.9,
+        -3.2,
+        0.2,
+        3.5,
+        8.0,
+        11.7,
+        13.8,
+        13.3,
+        9.6,
+        5.8,
+        0.2,
+        -3.0
+      ],
+      "sure_months": 0.87,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "nyc": [
+    {
+      "series": [
+        "109",
+        "111",
+        "202",
+        "204",
+        "207",
+        "209",
+        "212",
+        "305",
+        "317",
+        "404",
+        "412"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        119.0,
+        114.0,
+        103.0,
+        93.0,
+        98.0,
+        105.0,
+        111.0,
+        105.0,
+        95.0,
+        101.0,
+        108.0,
+        114.0
+      ],
+      "sure_months": 0.57,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 1.29
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1.04
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-31",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.74
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.08
+        },
+        {
+          "date": "2026-11-30",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.79
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.89
+        }
+      ],
+      "sure_days": 0.66
+    },
+    {
+      "series": [
+        "101",
+        "104",
+        "106",
+        "302",
+        "402"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        95.0,
+        94.0,
+        97.0,
+        101.0,
+        105.0,
+        110.0,
+        109.0,
+        104.0,
+        105.0,
+        104.0,
+        99.0,
+        96.0
+      ],
+      "sure_months": 0.39,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "Sun",
+          "times": 1.08
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 0.88
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 0.96
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.85
+        },
+        {
+          "date": "2026-10-31",
+          "like": "same",
+          "times": 1.21
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 1.15
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.86
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.66
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1
+        },
+        {
+          "date": "2026-11-30",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-12-21",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-12-22",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.89
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.68
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.63
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.89
+        }
+      ],
+      "sure_days": 0.7
+    },
+    {
+      "series": [
+        "307",
+        "310",
+        "312",
+        "315",
+        "407",
+        "409"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        104.0,
+        101.0,
+        98.0,
+        96.0,
+        100.0,
+        107.0,
+        110.0,
+        105.0,
+        99.0,
+        99.0,
+        99.0,
+        101.0
+      ],
+      "sure_months": 0.41,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 1.17
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.1
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1.04
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-31",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.74
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.08
+        },
+        {
+          "date": "2026-11-30",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.7
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.89
+        }
+      ],
+      "sure_days": 0.64
+    },
+    {
+      "series": [
+        "414",
+        "503"
+      ],
+      "clock": "none",
+      "tz": "America/New_York",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        94.0,
+        94.0,
+        96.0,
+        100.0,
+        107.0,
+        115.0,
+        124.0,
+        119.0,
+        105.0,
+        99.0,
+        94.0,
+        91.0
+      ],
+      "sure_months": 0.52,
+      "days": [
+        {
+          "date": "2026-07-03",
+          "like": "same",
+          "times": 0.87
+        },
+        {
+          "date": "2026-07-04",
+          "like": "same",
+          "times": 1.28
+        },
+        {
+          "date": "2026-07-05",
+          "like": "same",
+          "times": 1.16
+        },
+        {
+          "date": "2026-09-07",
+          "like": "Sun",
+          "times": 1.13
+        },
+        {
+          "date": "2026-10-12",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-10-31",
+          "like": "same",
+          "times": 1.14
+        },
+        {
+          "date": "2026-11-01",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-11-11",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-11-25",
+          "like": "same",
+          "times": 0.91
+        },
+        {
+          "date": "2026-11-26",
+          "like": "Sun",
+          "times": 0.74
+        },
+        {
+          "date": "2026-11-27",
+          "like": "Sat",
+          "times": 1.08
+        },
+        {
+          "date": "2026-11-30",
+          "like": "same",
+          "times": 1.09
+        },
+        {
+          "date": "2026-12-23",
+          "like": "same",
+          "times": 0.92
+        },
+        {
+          "date": "2026-12-24",
+          "like": "same",
+          "times": 0.76
+        },
+        {
+          "date": "2026-12-25",
+          "like": "Sun",
+          "times": 0.7
+        },
+        {
+          "date": "2026-12-26",
+          "like": "same",
+          "times": 0.89
+        }
+      ],
+      "sure_days": 0.62
+    }
+  ],
+  "elia": [
+    {
+      "series": [
+        "Antwerpen"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 51.2,
+        "lon": 4.62
+      },
+      "scale": "ratio",
+      "months": [
+        0.79,
+        1.46,
+        2.5,
+        3.66,
+        4.06,
+        4.12,
+        4.04,
+        3.56,
+        2.82,
+        1.79,
+        0.96,
+        0.61
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Brussel"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 50.85,
+        "lon": 4.36
+      },
+      "scale": "ratio",
+      "months": [
+        0.8,
+        1.45,
+        2.46,
+        3.58,
+        3.99,
+        4.05,
+        3.98,
+        3.51,
+        2.79,
+        1.77,
+        0.96,
+        0.62
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "OostVlaanderen"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 51.01,
+        "lon": 3.78
+      },
+      "scale": "ratio",
+      "months": [
+        0.82,
+        1.49,
+        2.52,
+        3.7,
+        4.12,
+        4.17,
+        4.09,
+        3.62,
+        2.85,
+        1.83,
+        1.0,
+        0.65
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "VlaamsBrabant"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 50.9,
+        "lon": 4.64
+      },
+      "scale": "ratio",
+      "months": [
+        0.82,
+        1.48,
+        2.5,
+        3.64,
+        4.06,
+        4.12,
+        4.04,
+        3.57,
+        2.83,
+        1.81,
+        0.99,
+        0.64
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Hainaut"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 50.46,
+        "lon": 3.99
+      },
+      "scale": "ratio",
+      "months": [
+        0.87,
+        1.54,
+        2.56,
+        3.67,
+        4.08,
+        4.14,
+        4.07,
+        3.61,
+        2.91,
+        1.88,
+        1.04,
+        0.69
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Liege"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 50.58,
+        "lon": 5.66
+      },
+      "scale": "ratio",
+      "months": [
+        0.82,
+        1.48,
+        2.49,
+        3.57,
+        3.99,
+        4.06,
+        4.04,
+        3.58,
+        2.83,
+        1.79,
+        0.98,
+        0.64
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Limburg"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 51.02,
+        "lon": 5.41
+      },
+      "scale": "ratio",
+      "months": [
+        0.83,
+        1.5,
+        2.54,
+        3.69,
+        4.11,
+        4.17,
+        4.12,
+        3.64,
+        2.89,
+        1.84,
+        1.0,
+        0.65
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Luxembourg"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 49.97,
+        "lon": 5.43
+      },
+      "scale": "ratio",
+      "months": [
+        0.82,
+        1.5,
+        2.55,
+        3.63,
+        4.03,
+        4.12,
+        4.15,
+        3.69,
+        2.91,
+        1.82,
+        0.94,
+        0.61
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "Namur"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 50.4,
+        "lon": 4.88
+      },
+      "scale": "ratio",
+      "months": [
+        0.84,
+        1.51,
+        2.53,
+        3.61,
+        4.02,
+        4.1,
+        4.05,
+        3.6,
+        2.87,
+        1.82,
+        0.99,
+        0.65
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "BrabantWallon"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 50.66,
+        "lon": 4.58
+      },
+      "scale": "ratio",
+      "months": [
+        0.85,
+        1.51,
+        2.53,
+        3.66,
+        4.06,
+        4.12,
+        4.07,
+        3.6,
+        2.87,
+        1.84,
+        1.02,
+        0.67
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "WestVlaanderen"
+      ],
+      "clock": "sun",
+      "tz": "Europe/Brussels",
+      "tide": false,
+      "sun": {
+        "lat": 51.01,
+        "lon": 3.05
+      },
+      "scale": "ratio",
+      "months": [
+        0.86,
+        1.55,
+        2.61,
+        3.86,
+        4.31,
+        4.35,
+        4.19,
+        3.76,
+        2.94,
+        1.9,
+        1.05,
+        0.69
+      ],
+      "sure_months": 0.9,
+      "days": [],
+      "sure_days": 0
+    }
+  ],
+  "smhi_flow": [
+    {
+      "series": [
+        "4",
+        "2358"
+      ],
+      "clock": "none",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.33,
+        0.28,
+        0.25,
+        0.41,
+        2.03,
+        3.02,
+        1.58,
+        1.18,
+        1.04,
+        0.91,
+        0.59,
+        0.4
+      ],
+      "sure_months": 0.8,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2128"
+      ],
+      "clock": "none",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.62,
+        1.64,
+        1.56,
+        1.31,
+        0.89,
+        0.59,
+        0.38,
+        0.36,
+        0.44,
+        0.65,
+        1.03,
+        1.46
+      ],
+      "sure_months": 0.52,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "1236",
+        "2218"
+      ],
+      "clock": "none",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        1.13,
+        1.1,
+        1.29,
+        1.5,
+        1.14,
+        0.76,
+        0.57,
+        0.55,
+        0.63,
+        0.84,
+        1.09,
+        1.24
+      ],
+      "sure_months": 0.27,
+      "days": [],
+      "sure_days": 0
+    },
+    {
+      "series": [
+        "2399",
+        "2598",
+        "2767"
+      ],
+      "clock": "none",
+      "tz": "Europe/Stockholm",
+      "tide": false,
+      "sun": null,
+      "scale": "ratio",
+      "months": [
+        0.55,
+        0.47,
+        0.47,
+        0.86,
+        2.28,
+        1.91,
+        1.21,
+        1.06,
+        1.07,
+        1.01,
+        0.77,
+        0.61
+      ],
+      "sure_months": 0.37,
+      "days": [],
+      "sure_days": 0
+    }
+  ]
+}

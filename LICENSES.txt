@@ -1,0 +1,88 @@
+Software and fonts included in this folder
+
+Everything the page needs is stored here. The page makes no request to any other site.
+
+Page and programs          MIT License                   licenses/MIT.txt
+  Files      index.html, assets/*.js, assets/*.py, assets/style.css, programs/
+  Note       assets/small_scipy.py is our own NumPy version of two SciPy functions.
+
+Pyodide 314.0.8            Mozilla Public License 2.0    licenses/pyodide-MPL-2.0.txt
+  Files      vendor/pyodide/pyodide.mjs, pyodide.asm.mjs.gz, pyodide.asm.wasm.gz, pyodide-lock.json
+  Source     https://github.com/pyodide/pyodide
+  Changes    Two files are compressed with gzip. The lock file lists only NumPy.
+
+Python 3.14.2 library      PSF License 2.0               licenses/python-PSF-2.0.txt
+  Files      vendor/pyodide/python_stdlib.zip, as shipped with Pyodide
+  Source     https://github.com/python/cpython
+
+NumPy 2.4.6                BSD 3-Clause                  licenses/numpy-BSD-3-Clause.txt
+  Files      vendor/pyodide/numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl, unmodified
+  Source     https://github.com/numpy/numpy
+  Note       The wheel also carries the licences of the code bundled with NumPy.
+
+Archivo                    SIL Open Font License 1.1     licenses/archivo-OFL-1.1.txt
+  Files      assets/fonts/archivo-latin.woff2, Latin subset
+  Source     https://github.com/Omnibus-Type/Archivo
+
+Spline Sans Mono           SIL Open Font License 1.1     licenses/splinesansmono-OFL-1.1.txt
+  Files      assets/fonts/splinesansmono-latin.woff2, Latin subset
+  Source     https://github.com/SorkinType/SplineSansMono
+
+
+Data shown on the page
+
+The data belong to their providers. We brought the readings to regular intervals and marked faulty ones as missing. The file data/nantes.bin.gz contains an adapted copy of the bicycle counts of Nantes and is available under the same licence as these, the ODbL 1.0.
+
+Pedestrians, Bahnhofstrasse, Zurich
+  Credit     Stadt Zürich, Stadtentwicklung, with data from hystreet.com
+  Licence    CC BY
+             https://creativecommons.org/licenses/by/4.0/
+  Source     https://data.stadt-zuerich.ch/dataset/hystreet_fussgaengerfrequenzen
+
+Petrol prices, Western Australia
+  Credit     FuelWatch, Government of Western Australia
+  Licence    CC BY 4.0
+             https://creativecommons.org/licenses/by/4.0/
+  Source     https://catalogue.data.wa.gov.au/dataset/fuelwatch-historic-fuel-prices
+
+Software downloads, npm registry
+  Credit     npm public registry, download counts
+  Licence    npm Open Source Terms
+             https://docs.npmjs.com/policies/open-source-terms/
+  Source     https://github.com/npm/registry/blob/main/docs/download-counts.md
+
+Bicycles, Nantes
+  Credit     Nantes Métropole
+  Licence    ODbL 1.0
+             https://opendatacommons.org/licenses/odbl/1-0/
+  Source     https://data.nantesmetropole.fr/explore/dataset/244400404_comptages-velo-nantes-metropole/
+
+Road traffic, Norway
+  Credit     Statens vegvesen, Norwegian Public Roads Administration
+  Licence    NLOD 2.0
+             https://data.norge.no/nlod/en/2.0
+  Source     https://trafikkdata.atlas.vegvesen.no/
+
+Public transport, New York
+  Credit     Metropolitan Transportation Authority, via data.ny.gov
+  Licence    OPEN-NY Terms of Use
+             https://data.ny.gov/download/77gx-ii52/application/pdf
+  Source     https://data.ny.gov/Transportation/MTA-Daily-Ridership-and-Traffic-Beginning-2020/sayj-mze2
+
+Rivers and tides, Ireland
+  Credit     Contains Irish Public Sector Information licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence (source waterlevel.ie, provided by the Office of Public Works)
+  Licence    CC BY 4.0
+             https://creativecommons.org/licenses/by/4.0/
+  Source     https://waterlevel.ie/
+
+Solar power, Belgium
+  Credit     Elia Transmission Belgium
+  Licence    Elia Open Data Licence, CC BY 4.0
+             https://opendata.elia.be/pages/licence/
+  Source     https://opendata.elia.be/explore/dataset/ods209/
+
+Diesel prices, France
+  Credit     Ministère de l'Économie, prix-carburants.gouv.fr
+  Licence    Licence Ouverte
+             https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+  Source     https://www.prix-carburants.gouv.fr/rubrique/opendata/

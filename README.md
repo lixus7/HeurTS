@@ -7,18 +7,20 @@
 <p><a href="https://github.com/lixus7/Time-Series-Works-Conferences">Du&nbsp;Yin</a><sup>1</sup>,
 <a href="https://yuetan031.github.io/">Yue&nbsp;Tan</a><sup>2</sup>,
 <a href="https://forrestxie9.github.io/Lindong_Xie/">Lindong&nbsp;Xie</a><sup>3,1</sup>,
+<a href="https://jingdu-cs.github.io/">Jing&nbsp;Du</a><sup>1,4</sup>,
 <a href="https://scholar.google.com/citations?user=wDfgGDkAAAAJ">Xiachong&nbsp;Lin</a><sup>1</sup>,
 <a href="https://ruiyiyang01.github.io/">Ruiyi&nbsp;Yang</a><sup>1</sup>,
 <a href="https://wilsonwongso.dev/">Wilson&nbsp;Wongso</a><sup>1</sup>,
 <a href="https://nktoan.github.io/">Toan&nbsp;Nguyen</a><sup>1</sup>,
-<a href="https://scholar.google.com/citations?user=NlNF6b0AAAAJ">Xiaobao&nbsp;Song</a><sup>4</sup>,
-<a href="https://haoxue01.github.io/">Hao&nbsp;Xue</a><sup>4,1</sup>,
+<a href="https://scholar.google.com/citations?user=NlNF6b0AAAAJ">Xiaobao&nbsp;Song</a><sup>5</sup>,
+<a href="https://haoxue01.github.io/">Hao&nbsp;Xue</a><sup>5,1</sup>,
 <a href="https://fsalim.github.io/">Flora&nbsp;Salim</a><sup>1</sup></p>
 
 <p><sup>1</sup>University of New South Wales &nbsp;
 <sup>2</sup>Griffith University<br>
 <sup>3</sup>The Hong Kong Polytechnic University &nbsp;
-<sup>4</sup>Hong Kong University of Science and Technology (Guangzhou)</p>
+<sup>4</sup>University of Auckland<br>
+<sup>5</sup>Hong Kong University of Science and Technology (Guangzhou)</p>
 
 <p>
 <a href="https://lixus7.github.io/HeurTS/"><img alt="Project page" src="https://img.shields.io/badge/Project-Page-d95f03"></a>
@@ -127,9 +129,9 @@ The [guide](docs/guide.md) explains every folder and shows how to use the almana
   title  = {{Heuristic Learning for Time Series Forecasting:
              Beating Neural Forecasters with Code and Common Sense}},
   author = {Yin, Du and Tan, Yue and Xie, Lindong and
-            Lin, Xiachong and Yang, Ruiyi and Wongso, Wilson and
-            Nguyen, Toan and Song, Xiaobao and Xue, Hao and
-            Salim, Flora},
+            Du, Jing and Lin, Xiachong and Yang, Ruiyi and
+            Wongso, Wilson and Nguyen, Toan and Song, Xiaobao and
+            Xue, Hao and Salim, Flora},
   year   = {2026},
   url    = {https://lixus7.github.io/HeurTS/}
 }

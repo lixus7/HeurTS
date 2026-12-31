@@ -10,6 +10,6 @@ The page is a static website and makes no request to any other site. To look at 
 python3 -m http.server 8000
 ```
 
-The programs in `programs/tailored/` are for reading. Each one calls HeurTS-General, which is not part of this branch. The smaller programs in the other folders run in the browser.
+The programs in `programs/tailored/` are for reading. HeurTS-General and all tailored programs are in the `main` branch. The smaller programs in the other folders run in the browser.
 
 The page and the programs are under the MIT License. `LICENSES.txt` lists the software, the fonts and the data sources with their own licences.

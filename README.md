@@ -1,6 +1,6 @@
 # HeurTS project page
 
-This branch holds the project page of **Heuristic Learning for Time Series Forecasting: Beating Neural Networks with Code and Common Sense**.
+This branch holds the project page of **Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense**.
 
 https://lixus7.github.io/HeurTS/
 

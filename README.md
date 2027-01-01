@@ -4,6 +4,8 @@ This branch holds the project page of **Heuristic Learning for Time Series Forec
 
 https://lixus7.github.io/HeurTS/
 
+The paper is at https://arxiv.org/abs/2612.50186
+
 The page is a static website and makes no request to any other site. To look at it on your own computer, start any static server in this folder.
 
 ```bash

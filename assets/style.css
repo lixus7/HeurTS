@@ -87,7 +87,7 @@ path.l{fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-width:2}.l.in
 table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:9px 14px;text-align:right;font-weight:400;border-bottom:1px solid var(--edge)}th:first-child,td:first-child{text-align:left;padding-left:0}thead th{white-space:nowrap;color:var(--mute);font-size:15px;vertical-align:bottom;line-height:1.25}.win{font-weight:760}
 .scroll{overflow-x:auto}#r-table{max-width:820px;width:100%}#r-table th{white-space:normal}#r-table th:not(:first-child){max-width:24ch}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px}.cols+.cols{margin-top:40px}.cols>div{display:grid;gap:10px;align-content:start;max-width:66ch}ul{padding-left:20px}
-.bib{font:14px/1.5 var(--mono);background:var(--paper);border:1px solid var(--edge);padding:14px;overflow-x:auto}
+.bib{font:14px/1.5 var(--mono);background:var(--paper);border:1px solid var(--edge);padding:14px;overflow-x:auto}@media(max-width:760px){.bib{white-space:pre-wrap;overflow-wrap:anywhere}}
 #how{padding-bottom:80px}
 #tip{position:absolute;z-index:5;pointer-events:none;background:var(--paper);border:1px solid var(--ink);padding:8px 11px;font-size:15px;line-height:1.4;white-space:nowrap;font-variant-numeric:tabular-nums}#tip div{display:flex;justify-content:space-between;gap:18px}#tip .ln{width:16px;margin-right:8px;vertical-align:middle}
 .err{border:1px solid var(--c2);background:var(--paper);padding:12px 14px}

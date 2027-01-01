@@ -23,6 +23,7 @@
 <sup>5</sup>Hong Kong University of Science and Technology (Guangzhou)</p>
 
 <p>
+<a href="https://arxiv.org/abs/2612.50186"><img alt="Paper on arXiv" src="https://img.shields.io/badge/arXiv-2612.50186-b31b1b"></a>
 <a href="https://lixus7.github.io/HeurTS/"><img alt="Project page" src="https://img.shields.io/badge/Project-Page-d95f03"></a>
 <a href="docs/guide.md"><img alt="Guide" src="https://img.shields.io/badge/Docs-Guide-367fba"></a>
 <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-858c94"></a>
@@ -37,7 +38,7 @@
 - **HeurTS-General** is a single program for any time series.
 - **HeurTS-Tailored** is the average of two programs written for one dataset, one by gpt-6.3-astra and one by Claude Opus 5.6.
 
-You can replay the forecasts and read the programs on the [project page](https://lixus7.github.io/HeurTS/).
+The [paper](https://arxiv.org/abs/2612.50186) describes the method and all experiments. On the [project page](https://lixus7.github.io/HeurTS/), you can replay the forecasts and read the programs.
 
 ## Quick start
 
@@ -126,14 +127,17 @@ The [guide](docs/guide.md) explains every folder and shows how to use the almana
 
 ```bibtex
 @misc{yin2026heurts,
-  title  = {{Heuristic Learning for Time Series Forecasting:
-             Beating Neural Forecasters with Code and Common Sense}},
+  title = {{Heuristic Learning for Time Series Forecasting:
+    Beating Neural Forecasters with Code and Common Sense}},
   author = {Yin, Du and Tan, Yue and Xie, Lindong and
-            Du, Jing and Lin, Xiachong and Yang, Ruiyi and
-            Wongso, Wilson and Nguyen, Toan and Song, Xiaobao and
-            Xue, Hao and Salim, Flora},
-  year   = {2026},
-  url    = {https://lixus7.github.io/HeurTS/}
+    Du, Jing and Lin, Xiachong and Yang, Ruiyi and
+    Wongso, Wilson and Nguyen, Toan and Song, Xiaobao and
+    Xue, Hao and Salim, Flora},
+  year = {2026},
+  eprint = {2612.50186},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {https://arxiv.org/abs/2612.50186}
 }
 ```
 

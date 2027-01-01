@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: If you use HeurTS, please cite it as below.
+message: If you use HeurTS, please cite the paper.
 title: "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense"
 type: software
 authors:
@@ -29,3 +29,33 @@ date-released: 2026-12-31
 license: MIT
 url: "https://lixus7.github.io/HeurTS/"
 repository-code: "https://github.com/lixus7/HeurTS"
+preferred-citation:
+  type: article
+  title: "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense"
+  authors:
+    - family-names: Yin
+      given-names: Du
+    - family-names: Tan
+      given-names: Yue
+    - family-names: Xie
+      given-names: Lindong
+    - family-names: Du
+      given-names: Jing
+    - family-names: Lin
+      given-names: Xiachong
+    - family-names: Yang
+      given-names: Ruiyi
+    - family-names: Wongso
+      given-names: Wilson
+    - family-names: Nguyen
+      given-names: Toan
+    - family-names: Song
+      given-names: Xiaobao
+    - family-names: Xue
+      given-names: Hao
+    - family-names: Salim
+      given-names: Flora
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.50186"
+  doi: "10.48550/arXiv.2612.50186"
+  url: "https://arxiv.org/abs/2612.50186"

@@ -36,7 +36,7 @@
 **HeurTS lets a large language model write down what it knows about time series as code.** The model reads the past of a dataset and writes a program that forecasts it. The program has no trained weights, and it runs on one CPU core without the language model.
 
 - **HeurTS-General** is a single program for any time series.
-- **HeurTS-Tailored** is the average of two programs written for one dataset, one by gpt-6.3-astra and one by Claude Opus 5.6.
+- **HeurTS-Tailored** is the average of two programs written for one dataset, one by GPT-6.3 Astra and one by Claude Opus 5.6.
 
 The [paper](https://arxiv.org/abs/2612.50186) describes the method and all experiments. On the [project page](https://lixus7.github.io/HeurTS/), you can replay the forecasts and read the programs.
 
@@ -99,7 +99,7 @@ The language models read the past of each dataset before they wrote its programs
 
 <img src="assets/subway.png" width="100%" alt="A tailored program for the New York City subway and its forecast for Christmas.">
 
-Claude Opus 5.6 wrote this program for the New York City subway from data up to 31 October, together with an almanac of holidays that gpt-6.3-astra had written. The program sets Christmas Day to 0.67 times a normal Sunday and forecasts 1.56 million riders, close to the true 1.49 million. Chronos-2 sees only the numbers and expects 4.22 million.
+Claude Opus 5.6 wrote this program for the New York City subway from data up to 31 October, together with an almanac of holidays that GPT-6.3 Astra had written. The program sets Christmas Day to 0.67 times a normal Sunday and forecasts 1.56 million riders, close to the true 1.49 million. Chronos-2 sees only the numbers and expects 4.22 million.
 
 ## Write a program for your own data
 

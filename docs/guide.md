@@ -5,7 +5,7 @@ The file `heurts.py` in the main folder offers the general and the tailored prog
 This repository holds **HeurTS**, a set of forecasting programs that large language models wrote as source code. They store no trained weights. About thirty constants of the general program were set by a small automatic search on practice series (in `forecasters/refined/best13/B8/members/replay1.py` and `replay2.py`), and its accuracy hardly changes when most of them are set back to default values. They need NumPy and SciPy and run on one CPU core.
 
 * The **general program**, HeurTS-General, forecasts any time series from its history alone.
-* A **tailored program** serves one dataset. The language model reads the past of the dataset, adds what it knows about the source, and writes a few kilobytes of code that improve the general program. HeurTS-Tailored is the average of two such programs, one by Claude Opus 5.6 and one by gpt-6.3-astra.
+* A **tailored program** serves one dataset. The language model reads the past of the dataset, adds what it knows about the source, and writes a few kilobytes of code that improve the general program. HeurTS-Tailored is the average of two such programs, one by Claude Opus 5.6 and one by GPT-6.3 Astra.
 * Most tailored programs also work around another forecaster, such as Chronos-2, without any change. The others forecast on their own.
 
 ## Results
